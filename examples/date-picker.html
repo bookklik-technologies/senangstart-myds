@@ -1,0 +1,31 @@
+<div ss-data="{ day: '' }" layout="flex col" space="g:[12px]" visual="text-size:small">
+  <label layout="flex col" space="g:tiny" visual="font:medium text-size:small">
+    Booking date
+    <input
+      type="date"
+      min="2027-01-01"
+      max="2027-12-31"
+      ss-model="day"
+      space="w:full min-w:none p-x:[12px] p-y:small"
+      visual="bg:white border-w:thin border:edge rounded:control text:body shadow:small focus:border:brand disabled:opacity:50"
+    />
+  </label>
+  <output ss-text="day || 'No day selected'"></output>
+  <button
+    type="button"
+    ss-on:click="day = ''"
+    space="p-x:[12px] p-y:small"
+    visual="bg:white text:body border:edge hover:bg:paper font:medium rounded:control border-w:thin text-size:small cursor:pointer disabled:opacity:50"
+  >
+    Clear
+  </button>
+  <label layout="flex col" space="g:tiny" visual="font:medium text-size:small">
+    Closed period
+    <input
+      type="date"
+      disabled
+      space="w:full min-w:none p-x:[12px] p-y:small"
+      visual="bg:white border-w:thin border:edge rounded:control text:body shadow:small focus:border:brand disabled:opacity:50"
+    />
+  </label>
+</div>

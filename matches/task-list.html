@@ -1,0 +1,76 @@
+<div ss-data="{ message: '' }"><div layout="flex col" space="g:large">
+  <section>
+    <h2 space="m-b:[12px]" visual="text-size:big font:strong">Check before start</h2>
+    <ul>
+      <li layout="flex items:start justify:between wrap" space="g:small p-y:[12px]" visual="border-b-w:thin border:edge hover:bg:paper">
+        <div>
+          <a href="#task" visual="font:medium hover:underline hover:text:ink hover:underline" ss-on:click.prevent="message = 'Demo destination: ' + $el.textContent.trim()">Check eligibility</a>
+          <p visual="text-size:small text:body"></p>
+        </div>
+        <span visual="text-size:small text:muted">Completed</span>
+      </li>
+      <li layout="flex items:start justify:between wrap" space="g:small p-y:[12px]" visual="border-b-w:thin border:edge hover:bg:paper">
+        <div>
+          <a href="#task" visual="font:medium hover:underline hover:text:ink hover:underline" ss-on:click.prevent="message = 'Demo destination: ' + $el.textContent.trim()">Read Terms of Service</a>
+          <p visual="text-size:small text:body"></p>
+        </div>
+        <span space="p-x:small p-y:tiny" visual="border-w:thin border:warning/20 rounded:control text:warning bg:cream text-size:small font:medium">
+          Incomplete
+        </span>
+      </li>
+    </ul>
+  </section>
+  <section>
+    <h2 space="m-b:[12px]" visual="text-size:big font:strong">Prepare application</h2>
+    <ul>
+      <li layout="flex items:start justify:between wrap" space="g:small p-y:[12px]" visual="border-b-w:thin border:edge hover:bg:paper">
+        <div>
+          <a href="#task" visual="font:medium hover:underline hover:text:ink hover:underline" ss-on:click.prevent="message = 'Demo destination: ' + $el.textContent.trim()">
+            Fill Out Personal Information
+          </a>
+          <p visual="text-size:small text:body"></p>
+        </div>
+        <span visual="text-size:small text:muted">Completed</span>
+      </li>
+      <li layout="flex items:start justify:between wrap" space="g:small p-y:[12px]" visual="border-b-w:thin border:edge hover:bg:paper">
+        <div>
+          <a href="#task" visual="font:medium hover:underline hover:text:ink hover:underline" ss-on:click.prevent="message = 'Demo destination: ' + $el.textContent.trim()">
+            Upload Supporting Documents
+          </a>
+          <p visual="text-size:small text:body">
+            Include payslips from the past 6 months
+          </p>
+        </div>
+        <span space="p-x:small p-y:tiny" visual="border-w:thin border:warning/20 rounded:control text:warning bg:cream text-size:small font:medium">
+          Incomplete
+        </span>
+      </li>
+      <li layout="flex items:start justify:between wrap" space="g:small p-y:[12px]" visual="border-b-w:thin border:edge hover:bg:paper">
+        <div>
+          <a href="#task" visual="font:medium hover:underline hover:text:ink hover:underline" ss-on:click.prevent="message = 'Demo destination: ' + $el.textContent.trim()">Verify Contact Details</a>
+          <p visual="text-size:small text:body"></p>
+        </div>
+        <span space="p-x:small p-y:tiny" visual="border-w:thin border:warning/20 rounded:control text:warning bg:cream text-size:small font:medium">
+          Incomplete
+        </span>
+      </li>
+      <li layout="flex items:start justify:between wrap" space="g:small p-y:[12px]" visual="border-b-w:thin border:edge hover:bg:paper">
+        <div>
+          <a href="#task" visual="font:medium hover:underline hover:text:ink hover:underline" ss-on:click.prevent="message = 'Demo destination: ' + $el.textContent.trim()">Pay Processing Fee</a>
+          <p visual="text-size:small text:body">Amount due RM120.00</p>
+        </div>
+        <span visual="text-size:small text:muted">Completed</span>
+      </li>
+      <li layout="flex items:start justify:between wrap" space="g:small p-y:[12px]" visual="border-b-w:thin border:edge hover:bg:paper">
+        <div>
+          <a href="#task" visual="font:medium hover:underline hover:text:ink hover:underline" ss-on:click.prevent="message = 'Demo destination: ' + $el.textContent.trim()">Submit Application</a>
+          <p visual="text-size:small text:body">Deadline: 31/12/2024 (30 days left)</p>
+        </div>
+        <span space="p-x:small p-y:tiny" visual="border-w:thin border:warning/20 rounded:control text:warning bg:cream text-size:small font:medium">
+          Incomplete
+        </span>
+      </li>
+    </ul>
+  </section>
+</div>
+<p role="status" ss-show="message" ss-text="message" space="m-t:small" visual="text:body text-size:small"></p></div>

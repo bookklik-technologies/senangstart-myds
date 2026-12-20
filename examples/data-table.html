@@ -1,0 +1,73 @@
+<div
+  ss-data="{ asc: true, empty: false, east: false, west: false }"
+  layout="flex col"
+  space="g:[12px]"
+  visual="text-size:small"
+>
+  <div layout="flex items:center wrap" space="g:small">
+    <button
+      type="button"
+      ss-on:click="asc = !asc"
+      space="p-x:[12px] p-y:small"
+      visual="bg:white text:body border:edge hover:bg:paper font:medium rounded:control border-w:thin text-size:small cursor:pointer disabled:opacity:50"
+    >
+      Sort by fee
+    </button>
+    <button
+      type="button"
+      ss-on:click="empty = !empty"
+      space="p-x:[12px] p-y:small"
+      visual="bg:white text:body border:edge hover:bg:paper font:medium rounded:control border-w:thin text-size:small cursor:pointer disabled:opacity:50"
+    >
+      Toggle empty
+    </button>
+  </div>
+  <div layout="overflow-x:auto">
+    <table space="w:full" visual="text:left">
+      <caption>Permit fees</caption>
+      <thead>
+        <tr>
+          <th>Pick</th>
+          <th>Area</th>
+          <th ss-bind:aria-sort="asc ? 'ascending' : 'descending'">
+            Fee
+            <span ss-text="asc ? '↑' : '↓'"></span>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr ss-show="!empty && asc">
+          <td space="p-y:small">
+            <input type="checkbox" aria-label="Select East" ss-model="east" />
+          </td>
+          <td>East</td>
+          <td>RM 20</td>
+        </tr>
+        <tr ss-show="!empty && asc">
+          <td space="p-y:small">
+            <input type="checkbox" aria-label="Select West" ss-model="west" />
+          </td>
+          <td>West</td>
+          <td>RM 30</td>
+        </tr>
+        <tr ss-show="!empty && !asc">
+          <td space="p-y:small">
+            <input type="checkbox" aria-label="Select West" ss-model="west" />
+          </td>
+          <td>West</td>
+          <td>RM 30</td>
+        </tr>
+        <tr ss-show="!empty && !asc">
+          <td space="p-y:small">
+            <input type="checkbox" aria-label="Select East" ss-model="east" />
+          </td>
+          <td>East</td>
+          <td>RM 20</td>
+        </tr>
+        <tr ss-show="empty">
+          <td colspan="3" space="p:medium" visual="text:center text:muted">No records</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

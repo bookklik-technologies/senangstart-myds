@@ -1,0 +1,18 @@
+<div layout="flex col" space="g:large">
+  <label layout="flex col" space="g:[6px]" visual="text-size:base text:ink" ss-data="{ note: &quot;Here is an example of a text input where the user is typing within the character limit.&quot; }">
+    Input label
+    <textarea rows="5" space="p:[10px] w:full" visual="border-w:thin border:edge rounded:control text:body [resize:none]" ss-model="note">Here is an example of a text input where the user is typing within the character limit.</textarea>
+    <span visual="text-size:small text:muted data-warning:text:warning data-over:text:error" ss-text="note.length &gt; 200 ? (200-note.length)+' characters over the limit' : (200-note.length)+' characters left'" aria-live="polite" ss-bind:data-warning="note.length&gt;=190 &amp;&amp; note.length&lt;=200" ss-bind:data-over="note.length&gt;200">115 characters left</span>
+  </label>
+  <label layout="flex col" space="g:[6px]" visual="text-size:base text:ink" ss-data="{ note: &quot;Here is an example of a text input where the user is nearing the character limit. They have only 10 characters remaining before they reach the limit, so they should finish their message now.&quot; }">
+    Input label
+    <textarea rows="5" space="p:[10px] w:full" visual="border-w:thin border:edge rounded:control text:body [resize:none]" ss-model="note">Here is an example of a text input where the user is nearing the character limit. They have only 10 characters remaining before they reach the limit, so they should finish their message now.</textarea>
+    <span visual="text-size:small text:muted data-warning:text:warning data-over:text:error" ss-text="note.length &gt; 200 ? (200-note.length)+' characters over the limit' : (200-note.length)+' characters left'" aria-live="polite" ss-bind:data-warning="note.length&gt;=190 &amp;&amp; note.length&lt;=200" ss-bind:data-over="note.length&gt;200">10 characters left</span>
+  </label>
+  <label layout="flex col" space="g:[6px]" visual="text-size:base text:ink" ss-data="{ note: &quot;Here is an example of a text input where the user has exceeded the character limit by a significant margin. In this case, the input has gone over the limit by 100 characters, which means they need to remove excess content in order to comply with the specified character limit. Please cut excess text.&quot; }">
+    Input label
+    <textarea rows="5" space="p:[10px] w:full" visual="border-w:thin border:edge rounded:control text:body [resize:none]" ss-model="note">Here is an example of a text input where the user has exceeded the character limit by a significant margin. In this case, the input has gone over the limit by 100 characters, which means they need to remove excess content in order to comply with the specified character limit. Please cut excess text.</textarea>
+    <span visual="text-size:small text:muted data-warning:text:warning data-over:text:error" ss-text="note.length &gt; 200 ? (200-note.length)+' characters over the limit' : (200-note.length)+' characters left'" aria-live="polite" ss-bind:data-warning="note.length&gt;=190 &amp;&amp; note.length&lt;=200" ss-bind:data-over="note.length&gt;200">-100 characters over the limit</span>
+  </label>
+</div>
+

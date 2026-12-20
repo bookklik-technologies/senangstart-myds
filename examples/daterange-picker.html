@@ -1,0 +1,32 @@
+<div
+  ss-data="{ start: '', end: '' }"
+  layout="flex col"
+  space="g:[12px]"
+  visual="text-size:small"
+>
+  <label layout="flex col" space="g:tiny" visual="font:medium text-size:small">
+    Start date
+    <input
+      type="date"
+      ss-model="start"
+      space="w:full min-w:none p-x:[12px] p-y:small"
+      visual="bg:white border-w:thin border:edge rounded:control text:body shadow:small focus:border:brand disabled:opacity:50"
+    />
+  </label>
+  <label layout="flex col" space="g:tiny" visual="font:medium text-size:small">
+    End date
+    <input
+      type="date"
+      ss-model="end"
+      space="w:full min-w:none p-x:[12px] p-y:small"
+      visual="bg:white border-w:thin border:edge rounded:control text:body shadow:small focus:border:brand disabled:opacity:50"
+    />
+  </label>
+  <div role="status">
+    <p ss-show="!start || !end">Choose both dates.</p>
+    <p ss-show="start && end && start > end" visual="text:error">
+      End date must not precede start date.
+    </p>
+    <p ss-show="start && end && start <= end" visual="text:success">Valid date range</p>
+  </div>
+</div>

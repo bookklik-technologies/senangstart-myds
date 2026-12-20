@@ -1,0 +1,26 @@
+<div
+  ss-data="{ dark: false }"
+  layout="flex col"
+  space="g:[12px]"
+  visual="text-size:small"
+>
+  <button
+    type="button"
+    ss-on:click="dark = !dark"
+    ss-bind:aria-pressed="dark ? 'true' : 'false'"
+    space="p-x:[12px] p-y:small"
+    visual="bg:white text:body border:edge hover:bg:paper font:medium rounded:control border-w:thin text-size:small cursor:pointer disabled:opacity:50"
+  >
+    Change theme
+  </button>
+  <div
+    ss-show="!dark"
+    space="p:medium"
+    visual="bg:white text:ink rounded:medium border-w:thin border:edge"
+  >
+    Light · Permit services
+  </div>
+  <div ss-show="dark" space="p:medium" visual="bg:ink text:white rounded:medium">
+    Dark · Permit services
+  </div>
+</div>

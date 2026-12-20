@@ -1,0 +1,35 @@
+<div ss-data="{ done: false }">
+  <div space="min-h:[240px]">
+    <button
+      type="button"
+      ss-on:click="$refs.modal.showModal()"
+      space="p-x:[12px] p-y:small"
+      visual="bg:brand text:white border:brand hover:bg:deep font:medium rounded:control border-w:thin text-size:small cursor:pointer disabled:opacity:50"
+    >
+      View details
+    </button>
+    <dialog
+      ss-ref="modal"
+      aria-labelledby="heading"
+      aria-describedby="message"
+      space="m:auto p:medium w:[90%] max-w:[420px]"
+      visual="rounded:medium bg:white shadow:big text:ink"
+    >
+      <div layout="flex col" space="g:[12px]" visual="text-size:small">
+        <h2 id="heading" visual="text-size:large font:strong">Application details</h2>
+        <p id="message">Your permit is valid for 30 days from the date of issue.</p>
+        <div layout="flex items:center wrap" space="g:small">
+          <button
+            type="button"
+            ss-on:click="$refs.modal.close()"
+            autofocus
+            space="p-x:[12px] p-y:small"
+            visual="bg:white text:body border:edge hover:bg:paper font:medium rounded:control border-w:thin text-size:small cursor:pointer disabled:opacity:50"
+          >
+            Close
+          </button>
+        </div>
+      </div>
+    </dialog>
+  </div>
+</div>

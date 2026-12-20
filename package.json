@@ -1,0 +1,46 @@
+{
+  "name": "senangstart-myds",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Independent HTML recipes of MYDS (Malaysia Government Design System) components built with SenangStart CSS, Actions and Icons, documented with VitePress.",
+  "license": "MIT",
+  "author": "A.Hakim Noor",
+  "homepage": "https://bookklik-technologies.github.io/senangstart-myds/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bookklik-technologies/senangstart-myds.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bookklik-technologies/senangstart-myds/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "myds",
+    "senangstart",
+    "design-system",
+    "malaysia",
+    "vitepress",
+    "html"
+  ],
+  "scripts": {
+    "prepare:docs": "node prepare.mjs && senangstart build",
+    "dev": "npm run prepare:docs && vitepress dev docs",
+    "build": "npm run prepare:docs && vitepress build docs",
+    "preview": "vitepress preview docs",
+    "test": "npm run prepare:docs && node tests/documentation.mjs && node tests/code-view.mjs"
+  },
+  "dependencies": {
+    "@bookklik/senangstart-actions": "0.1.7",
+    "@bookklik/senangstart-css": "0.5.0",
+    "@bookklik/senangstart-icons": "1.0.17",
+    "@fontsource-variable/inter": "5.3.2",
+    "@fontsource/poppins": "5.3.1",
+    "vitepress": "1.6.4"
+  },
+  "devDependencies": {
+    "prettier": "3.6.2"
+  }
+}

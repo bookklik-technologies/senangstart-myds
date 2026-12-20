@@ -1,0 +1,48 @@
+<div ss-data="{ message: '' }"><div layout="flex col" space="g:medium">
+  <div layout="flex items:center" space="p-y:small p-x:[18px] tab:p-x:[24px] g:small" visual="border-b-w:thin border:edge">
+    <span layout="shrink-0" space="p-x:small p-y:tiny" visual="font:medium rounded:control text-size:small bg:sky text:brand border-w:thin border:brand/20">
+      Alpha
+    </span>
+    <p visual="text-size:small text:body">
+      This is a new service. Help us improve it.
+      <a href="#feedback" visual="text:brand underline hover:text:ink hover:underline" ss-on:click.prevent="message = 'Demo destination: ' + $el.textContent.trim()">Send us your feedback here.</a>
+    </p>
+  </div>
+  <div layout="flex items:center" space="p-y:small p-x:[18px] tab:p-x:[24px] g:small" visual="border-b-w:thin border:edge">
+    <span layout="shrink-0" space="p-x:small p-y:tiny" visual="font:medium rounded:control text-size:small bg:sky text:brand border-w:thin border:brand/20">
+      Beta
+    </span>
+    <p visual="text-size:small text:body">
+      This service is in Beta. Your feedback is essential for improvements.
+      <a href="#feedback" visual="text:brand underline hover:text:ink hover:underline" ss-on:click.prevent="message = 'Demo destination: ' + $el.textContent.trim()">Send us your feedback here.</a>
+    </p>
+  </div>
+  <div layout="flex items:center" space="p-y:small p-x:[18px] tab:p-x:[24px] g:small" visual="border-b-w:thin border:edge">
+    <span layout="shrink-0" space="p-x:small p-y:tiny" visual="font:medium rounded:control text-size:small bg:mint text:success border-w:thin border:success/20">
+      Public Beta
+    </span>
+    <p visual="text-size:small text:body">
+      Welcome to the Public Beta! Try out the service and share your feedback.
+      <a href="#feedback" visual="text:brand underline hover:text:ink hover:underline" ss-on:click.prevent="message = 'Demo destination: ' + $el.textContent.trim()">Send us your feedback here.</a>
+    </p>
+  </div>
+  <div layout="flex items:center" space="p-y:small p-x:[18px] tab:p-x:[24px] g:small" visual="border-b-w:thin border:edge">
+    <span layout="shrink-0" space="p-x:small p-y:tiny" visual="font:medium rounded:control text-size:small bg:cream text:warning border-w:thin border:warning/20">
+      Maintenance
+    </span>
+    <p visual="text-size:small text:body">
+      This service is undergoing maintenance. Thank you for your patience.
+      <a href="#feedback" visual="text:brand underline hover:text:ink hover:underline" ss-on:click.prevent="message = 'Demo destination: ' + $el.textContent.trim()">Send us your feedback here.</a>
+    </p>
+  </div>
+  <div layout="flex items:center" space="p-y:small p-x:[18px] tab:p-x:[24px] g:small" visual="border-b-w:thin border:edge">
+    <span layout="shrink-0" space="p-x:small p-y:tiny" visual="font:medium rounded:control text-size:small bg:rose text:error border-w:thin border:error/20">
+      Retired
+    </span>
+    <p visual="text-size:small text:body">
+      This service has been retired and is no longer available. Thank you for your
+      support.
+    </p>
+  </div>
+</div>
+<p role="status" ss-show="message" ss-text="message" space="m-t:small" visual="text:body text-size:small"></p></div>

@@ -1,0 +1,29 @@
+<nav aria-label="Results" ss-data="{ n: 1 }">
+  <div layout="flex wrap items:center" space="g:small">
+    <button
+      type="button"
+      ss-on:click="n--"
+      ss-bind:disabled="n === 1"
+      layout="inline-flex items:center justify:center"
+      space="p-x:[12px] p-y:small g:[6px]"
+      visual="bg:white border:edge text:body hover:bg:paper rounded:control border-w:thin font:medium shadow:small cursor:pointer disabled:opacity:50"
+    >
+      Previous
+    </button>
+    <span aria-live="polite" visual="text:body text-size:small">
+      Page
+      <span ss-text="n">1</span>
+      of 3
+    </span>
+    <button
+      type="button"
+      ss-on:click="n++"
+      ss-bind:disabled="n === 3"
+      layout="inline-flex items:center justify:center"
+      space="p-x:[12px] p-y:small g:[6px]"
+      visual="bg:white border:edge text:body hover:bg:paper rounded:control border-w:thin font:medium shadow:small cursor:pointer disabled:opacity:50"
+    >
+      Next
+    </button>
+  </div>
+</nav>

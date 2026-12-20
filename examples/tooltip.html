@@ -1,0 +1,26 @@
+<div ss-data="{ hint: false }">
+  <div space="min-h:[114px]">
+    <button
+      type="button"
+      aria-describedby="help"
+      ss-on:mouseenter="hint = true"
+      ss-on:mouseleave="hint = false"
+      ss-on:focus="hint = true"
+      ss-on:blur="hint = false"
+      ss-on:keydown.escape="hint = false"
+      space="p-x:[12px] p-y:small"
+      visual="bg:white text:body border:edge hover:bg:paper font:medium rounded:control border-w:thin text-size:small cursor:pointer disabled:opacity:50"
+    >
+      Reference number ⓘ
+    </button>
+    <p
+      role="tooltip"
+      id="help"
+      ss-show="hint"
+      space="p:small m-t:small w:fit"
+      visual="rounded:control bg:ink text:white text-size:small"
+    >
+      Look below the date on your receipt.
+    </p>
+  </div>
+</div>

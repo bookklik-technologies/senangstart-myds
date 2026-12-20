@@ -1,0 +1,28 @@
+<div ss-data="{ saved: false }">
+  <button
+    type="button"
+    ss-on:click="saved = true"
+    layout="inline-flex items:center justify:center"
+    space="p-x:[12px] p-y:small g:[6px]"
+    visual="bg:brand border:brand text:white hover:bg:deep rounded:control border-w:thin font:medium shadow:small cursor:pointer disabled:opacity:50"
+  >
+    Save sample
+  </button>
+  <div role="status">
+    <div
+      ss-show="saved"
+      layout="flex justify:between items:center"
+      space="m-t:medium p:medium"
+      visual="rounded:medium shadow:medium border-w:thin border:edge"
+    >
+      <span>Sample saved</span>
+      <button
+        type="button"
+        ss-on:click="saved = false"
+        visual="text:brand cursor:pointer"
+      >
+        Dismiss
+      </button>
+    </div>
+  </div>
+</div>

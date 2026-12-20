@@ -1,0 +1,33 @@
+<div ss-data="{ note: '' }" layout="flex col" space="g:[12px]" visual="text-size:small">
+  <label for="note">Reason for request</label>
+  <textarea
+    id="note"
+    rows="3"
+    ss-model="note"
+    aria-describedby="count"
+    space="w:full min-w:none p-x:[12px] p-y:small"
+    visual="bg:white border-w:thin border:edge rounded:control text:body shadow:small focus:border:brand disabled:opacity:50"
+  ></textarea>
+  <div id="count" aria-live="polite">
+    <p ss-show="note.length < 30" visual="text:body">
+      <span ss-text="40 - note.length"></span>
+      characters remaining
+    </p>
+    <p ss-show="note.length >= 30 && note.length <= 40" visual="text:warning">
+      <span ss-text="40 - note.length"></span>
+      characters left
+    </p>
+    <p ss-show="note.length > 40" visual="text:error">
+      <span ss-text="note.length - 40"></span>
+      over the limit
+    </p>
+  </div>
+  <button
+    type="button"
+    ss-bind:disabled="note.length > 40"
+    space="p-x:[12px] p-y:small"
+    visual="bg:brand text:white border:brand hover:bg:deep font:medium rounded:control border-w:thin text-size:small cursor:pointer disabled:opacity:50"
+  >
+    Continue
+  </button>
+</div>

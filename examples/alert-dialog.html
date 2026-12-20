@@ -1,0 +1,45 @@
+<div ss-data="{ done: false }">
+  <div space="min-h:[240px]">
+    <button
+      type="button"
+      ss-on:click="$refs.modal.showModal()"
+      space="p-x:[12px] p-y:small"
+      visual="bg:danger text:white border:danger hover:bg:error font:medium rounded:control border-w:thin text-size:small cursor:pointer disabled:opacity:50"
+    >
+      Discard draft
+    </button>
+    <dialog
+      role="alertdialog"
+      ss-ref="modal"
+      aria-labelledby="heading"
+      aria-describedby="message"
+      space="m:auto p:medium w:[90%] max-w:[420px]"
+      visual="rounded:medium bg:white shadow:big text:ink"
+    >
+      <div layout="flex col" space="g:[12px]" visual="text-size:small">
+        <h2 id="heading" visual="text-size:large font:strong">Discard this draft?</h2>
+        <p id="message">Unsaved changes will be lost. This is a demonstration.</p>
+        <div layout="flex items:center wrap" space="g:small">
+          <button
+            type="button"
+            ss-on:click="$refs.modal.close()"
+            autofocus
+            space="p-x:[12px] p-y:small"
+            visual="bg:white text:body border:edge hover:bg:paper font:medium rounded:control border-w:thin text-size:small cursor:pointer disabled:opacity:50"
+          >
+            Cancel
+          </button>
+          <button
+            type="button"
+            ss-on:click="done = true; $refs.modal.close()"
+            space="p-x:[12px] p-y:small"
+            visual="bg:danger text:white border:danger hover:bg:error font:medium rounded:control border-w:thin text-size:small cursor:pointer disabled:opacity:50"
+          >
+            Discard
+          </button>
+        </div>
+      </div>
+    </dialog>
+    <p role="status" ss-show="done">Sample draft discarded.</p>
+  </div>
+</div>

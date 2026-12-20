@@ -1,0 +1,149 @@
+<div layout="flex col" space="g:[12px]" visual="text-size:small">
+  <div
+    ss-data="{ active: 0 }"
+    layout="flex col"
+    space="g:[12px]"
+    visual="text-size:small"
+  >
+    <div layout="flex wrap" space="p:tiny g:tiny" visual="rounded:medium bg:white">
+      <button
+        type="button"
+        ss-on:click="active = 0"
+        ss-bind:aria-pressed="active === 0 ? 'true' : 'false'"
+        visual="cursor:pointer"
+      >
+        <span
+          ss-show="active === 0"
+          layout="block"
+          space="p:small"
+          visual="font:medium border-b-w:regular border:brand text:brand"
+        >
+          Overview
+        </span>
+        <span ss-show="active !== 0" layout="block" space="p:small" visual="text:muted">
+          Overview
+        </span>
+      </button>
+      <button
+        type="button"
+        ss-on:click="active = 1"
+        ss-bind:aria-pressed="active === 1 ? 'true' : 'false'"
+        visual="cursor:pointer"
+      >
+        <span
+          ss-show="active === 1"
+          layout="block"
+          space="p:small"
+          visual="font:medium border-b-w:regular border:brand text:brand"
+        >
+          Files (2)
+        </span>
+        <span ss-show="active !== 1" layout="block" space="p:small" visual="text:muted">
+          Files (2)
+        </span>
+      </button>
+    </div>
+    <p
+      aria-live="polite"
+      ss-text="active === 0 ? 'Permit PJ-2048' : 'Receipt.pdf · Permit.pdf'"
+    ></p>
+  </div>
+  <div
+    ss-data="{ active: 0 }"
+    layout="flex col"
+    space="g:[12px]"
+    visual="text-size:small"
+  >
+    <div layout="flex wrap" space="p:tiny g:tiny" visual="rounded:medium bg:white">
+      <button
+        type="button"
+        ss-on:click="active = 0"
+        ss-bind:aria-pressed="active === 0 ? 'true' : 'false'"
+        visual="cursor:pointer"
+      >
+        <span
+          ss-show="active === 0"
+          layout="block"
+          space="p:small"
+          visual="font:medium bg:wash rounded:round text:ink"
+        >
+          Overview
+        </span>
+        <span ss-show="active !== 0" layout="block" space="p:small" visual="text:muted">
+          Overview
+        </span>
+      </button>
+      <button
+        type="button"
+        ss-on:click="active = 1"
+        ss-bind:aria-pressed="active === 1 ? 'true' : 'false'"
+        visual="cursor:pointer"
+      >
+        <span
+          ss-show="active === 1"
+          layout="block"
+          space="p:small"
+          visual="font:medium bg:wash rounded:round text:ink"
+        >
+          Files (2)
+        </span>
+        <span ss-show="active !== 1" layout="block" space="p:small" visual="text:muted">
+          Files (2)
+        </span>
+      </button>
+    </div>
+    <p
+      aria-live="polite"
+      ss-text="active === 0 ? 'Permit PJ-2048' : 'Receipt.pdf · Permit.pdf'"
+    ></p>
+  </div>
+  <div
+    ss-data="{ active: 0 }"
+    layout="flex col"
+    space="g:[12px]"
+    visual="text-size:small"
+  >
+    <div layout="flex wrap" space="p:tiny g:tiny" visual="rounded:medium bg:wash">
+      <button
+        type="button"
+        ss-on:click="active = 0"
+        ss-bind:aria-pressed="active === 0 ? 'true' : 'false'"
+        visual="cursor:pointer"
+      >
+        <span
+          ss-show="active === 0"
+          layout="block"
+          space="p:small"
+          visual="font:medium bg:white border-w:thin border:edge rounded:control shadow:small"
+        >
+          Overview
+        </span>
+        <span ss-show="active !== 0" layout="block" space="p:small" visual="text:muted">
+          Overview
+        </span>
+      </button>
+      <button
+        type="button"
+        ss-on:click="active = 1"
+        ss-bind:aria-pressed="active === 1 ? 'true' : 'false'"
+        visual="cursor:pointer"
+      >
+        <span
+          ss-show="active === 1"
+          layout="block"
+          space="p:small"
+          visual="font:medium bg:white border-w:thin border:edge rounded:control shadow:small"
+        >
+          Files (2)
+        </span>
+        <span ss-show="active !== 1" layout="block" space="p:small" visual="text:muted">
+          Files (2)
+        </span>
+      </button>
+    </div>
+    <p
+      aria-live="polite"
+      ss-text="active === 0 ? 'Permit PJ-2048' : 'Receipt.pdf · Permit.pdf'"
+    ></p>
+  </div>
+</div>

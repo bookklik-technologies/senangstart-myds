@@ -1,0 +1,11 @@
+<div ss-data="{ message: '' }"><div layout="flex col" space="g:medium">
+  <a href="#articles" layout="inline-flex items:center" space="g:[6px] w:fit" visual="font:medium text:brand text-size:small hover:underline [text-underline-position:from-font] hover:text:ink hover:underline [text-underline-position:from-font]" ss-on:click.prevent="message = 'Demo destination: ' + $el.textContent.trim()">
+    <ss-icon icon="arrow-left" aria-hidden="true"></ss-icon>
+    Back
+  </a>
+  <a href="#articles" layout="inline-flex items:center" space="g:[6px] w:fit" visual="font:medium text:brand text-size:small hover:underline [text-underline-position:from-font] hover:text:ink hover:underline [text-underline-position:from-font]" ss-on:click.prevent="message = 'Demo destination: ' + $el.textContent.trim()">
+    <ss-icon icon="arrow-left" aria-hidden="true"></ss-icon>
+    Back to all articles
+  </a>
+</div>
+<p role="status" ss-show="message" ss-text="message" space="m-t:small" visual="text:body text-size:small"></p></div>

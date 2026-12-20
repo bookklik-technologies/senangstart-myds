@@ -1,0 +1,116 @@
+<div
+  ss-data="{ email: true, sms: false, post: false }"
+  layout="flex col"
+  space="g:[12px]"
+  visual="text-size:small"
+>
+  <div layout="flex items:center" space="g:small">
+    <button
+      type="button"
+      role="switch"
+      aria-label="Email reminders"
+      ss-bind:aria-checked="email ? 'true' : 'false'"
+      ss-on:click="email = !email"
+      visual="cursor:pointer rounded:round disabled:opacity:50"
+    >
+      <span
+        ss-show="email"
+        layout="flex justify:end"
+        space="w:[40px] p:[3px]"
+        visual="rounded:round bg:brand"
+      >
+        <span
+          layout="block"
+          space="w:[16px] h:[16px]"
+          visual="bg:white rounded:round shadow:small"
+        ></span>
+      </span>
+      <span
+        ss-show="!email"
+        layout="flex"
+        space="w:[40px] p:[3px]"
+        visual="rounded:round bg:muted"
+      >
+        <span
+          layout="block"
+          space="w:[16px] h:[16px]"
+          visual="bg:white rounded:round shadow:small"
+        ></span>
+      </span>
+    </button>
+    Email reminders
+  </div>
+  <div layout="flex items:center" space="g:small">
+    <button
+      type="button"
+      role="switch"
+      aria-label="Text reminders"
+      ss-bind:aria-checked="sms ? 'true' : 'false'"
+      ss-on:click="sms = !sms"
+      visual="cursor:pointer rounded:round disabled:opacity:50"
+    >
+      <span
+        ss-show="sms"
+        layout="flex justify:end"
+        space="w:[48px] p:[3px]"
+        visual="rounded:round bg:brand"
+      >
+        <span
+          layout="block"
+          space="w:[20px] h:[20px]"
+          visual="bg:white rounded:round shadow:small"
+        ></span>
+      </span>
+      <span
+        ss-show="!sms"
+        layout="flex"
+        space="w:[48px] p:[3px]"
+        visual="rounded:round bg:muted"
+      >
+        <span
+          layout="block"
+          space="w:[20px] h:[20px]"
+          visual="bg:white rounded:round shadow:small"
+        ></span>
+      </span>
+    </button>
+    Text reminders
+  </div>
+  <div layout="flex items:center" space="g:small">
+    <button
+      type="button"
+      role="switch"
+      disabled
+      aria-label="Postal reminders"
+      ss-bind:aria-checked="post ? 'true' : 'false'"
+      ss-on:click="post = !post"
+      visual="cursor:pointer rounded:round disabled:opacity:50"
+    >
+      <span
+        ss-show="post"
+        layout="flex justify:end"
+        space="w:[40px] p:[3px]"
+        visual="rounded:round bg:brand"
+      >
+        <span
+          layout="block"
+          space="w:[16px] h:[16px]"
+          visual="bg:white rounded:round shadow:small"
+        ></span>
+      </span>
+      <span
+        ss-show="!post"
+        layout="flex"
+        space="w:[40px] p:[3px]"
+        visual="rounded:round bg:muted"
+      >
+        <span
+          layout="block"
+          space="w:[16px] h:[16px]"
+          visual="bg:white rounded:round shadow:small"
+        ></span>
+      </span>
+    </button>
+    Postal reminders
+  </div>
+</div>

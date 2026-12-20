@@ -1,0 +1,290 @@
+{
+  "button": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/button.mdx#L27",
+    "helperURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/components/myds.tsx",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. The example verse is local; browser or iframe policies may suppress native alerts."
+  },
+  "link": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/link.mdx#L15",
+    "helperURL": "",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. The destination is a local fragment in the standalone demonstration."
+  },
+  "pill": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/pill.mdx#L12",
+    "helperURL": "",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. This is a local HTML example; visual and interaction parity are not certified."
+  },
+  "input": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/input.mdx#L13",
+    "helperURL": "",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. This is a local HTML example; visual and interaction parity are not certified."
+  },
+  "select": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/select.mdx#L30",
+    "helperURL": "",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. Labels are displayed once. The published spelling Pineapple1 is intentional."
+  },
+  "textarea": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/text-area.mdx#L13",
+    "helperURL": "",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. This is a local HTML example; visual and interaction parity are not certified."
+  },
+  "date-field": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/date-field.mdx#L14",
+    "helperURL": "",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. Native date controls and the calendar affordance vary by browser and locale."
+  },
+  "radio": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/radio.mdx#L24",
+    "helperURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/radio.client.tsx",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. Native radio inputs provide grouping and keyboard behaviour."
+  },
+  "checkbox": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/checkbox.mdx#L12",
+    "helperURL": "",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. The native checkbox appearance depends on the browser."
+  },
+  "tag": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/tag.mdx#L13",
+    "helperURL": "",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. This is a local HTML example; visual and interaction parity are not certified."
+  },
+  "callout": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/callout.mdx#L20",
+    "helperURL": "",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. This is a local HTML example; visual and interaction parity are not certified."
+  },
+  "toast": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/toast.mdx#L23",
+    "helperURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/components/myds.tsx",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. This is a local HTML example; visual and interaction parity are not certified."
+  },
+  "accordion": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/accordion.mdx#L99",
+    "helperURL": "",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. This is a local HTML example; visual and interaction parity are not certified."
+  },
+  "breadcrumb": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/breadcrumb.mdx#L18",
+    "helperURL": "",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. This is a local HTML example; visual and interaction parity are not certified."
+  },
+  "pagination": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/pagination.mdx#L24",
+    "helperURL": "",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. This is a local HTML example; visual and interaction parity are not certified."
+  },
+  "summary-list": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/summarylist.mdx#L28",
+    "helperURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/components/myds.tsx",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. This application and its actions are illustrative; no real documents are requested."
+  },
+  "table": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/table.mdx#L23",
+    "helperURL": "",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. This is a local HTML example; visual and interaction parity are not certified."
+  },
+  "dialog": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/dialog.mdx#L24",
+    "helperURL": "",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. The replica uses a native dialog rather than React portals."
+  },
+  "alert-dialog": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/alert-dialog.mdx#L22",
+    "helperURL": "",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. The replica uses a native dialog rather than React portals."
+  },
+  "dropdown": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/dropdown.mdx#L26",
+    "helperURL": "",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. This is a local HTML example; visual and interaction parity are not certified."
+  },
+  "tooltip": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/tooltip.mdx#L18",
+    "helperURL": "",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. The question icon and position are adapted to the embedded preview; no viewport collision engine."
+  },
+  "label": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/label.mdx#L15",
+    "helperURL": "",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. This is a local HTML example; visual and interaction parity are not certified."
+  },
+  "password-input": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/design/(components)/password-input.mdx#L1",
+    "helperURL": "",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the Design illustrations. There is no paired Develop preview. This is a local HTML example; visual and interaction parity are not certified."
+  },
+  "input-otp": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/input-otp.mdx#L13",
+    "helperURL": "",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. One local text input drives four slots. No authentication, submission or verification occurs."
+  },
+  "character-count": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/design/(components)/character-count.mdx#L1",
+    "helperURL": "",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the Design illustrations. There is no paired Develop preview. This is a local HTML example; visual and interaction parity are not certified."
+  },
+  "file-upload": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/design/(components)/file-upload.mdx#L1",
+    "helperURL": "",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the Design illustrations. There is no paired Develop preview. File list and removal are local. No upload or file transfer occurs."
+  },
+  "search-bar": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/search-bar.mdx#L41",
+    "helperURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/search-bar.client.tsx",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. Search uses the documented names and notes locally. There is no remote search service."
+  },
+  "date-picker": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/date-picker.mdx#L14",
+    "helperURL": "",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. Local calendar with native month and year selectors. Uses a modal at all widths rather than a desktop popover."
+  },
+  "daterange-picker": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/daterange-picker.mdx#L21",
+    "helperURL": "",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. Two date controls, local bounds and a modal calendar. The controls wrap at narrow widths."
+  },
+  "toggle": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/toggle.mdx#L13",
+    "helperURL": "",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. This is a local HTML example; visual and interaction parity are not certified."
+  },
+  "masthead": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/masthead.mdx#L25",
+    "helperURL": "",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. Only the disclosure in this isolated example is interactive. Some icon shapes are approximations."
+  },
+  "navbar": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/navbar.mdx#L34",
+    "helperURL": "",
+    "revisionAction": "Retained",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. The document preview uses a narrower desktop breakpoint than the React component. Search and language are local demonstrations."
+  },
+  "footer-logo": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/footer-logo.mdx#L32",
+    "helperURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/footer-logo.client.tsx",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. The original partner marks are embedded for offline display. Social links are local."
+  },
+  "footer": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/footer.mdx#L36",
+    "helperURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/components/myds.tsx",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. Social links are local and some icons are approximations. The footer scrolls within a 250px viewport."
+  },
+  "backlink": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/design/(components)/backlink.mdx#L1",
+    "helperURL": "",
+    "revisionAction": "Retained",
+    "scopeNote": "Based on the Design illustrations. There is no paired Develop preview. This is a local HTML example; visual and interaction parity are not certified."
+  },
+  "skiplink": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/skiplink.mdx#L13",
+    "helperURL": "",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. This is a local HTML example; visual and interaction parity are not certified."
+  },
+  "theme-switch": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/theme-switch.mdx#L17",
+    "helperURL": "",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. Changes only the preview surface. Does not persist a preference."
+  },
+  "announcebar": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/announcebar.mdx#L17",
+    "helperURL": "",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. This is a local HTML example; visual and interaction parity are not certified."
+  },
+  "phase-banner": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/design/(components)/phase-banner.mdx#L1",
+    "helperURL": "",
+    "revisionAction": "Retained",
+    "scopeNote": "Based on the Design illustrations. There is no paired Develop preview. This is a local HTML example; visual and interaction parity are not certified."
+  },
+  "panel": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/design/(components)/panel.mdx#L1",
+    "helperURL": "",
+    "revisionAction": "Retained",
+    "scopeNote": "Based on the Design illustrations. There is no paired Develop preview. This is a local HTML example; visual and interaction parity are not certified."
+  },
+  "cookies-banner": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/cookies-banner.mdx#L18",
+    "helperURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/components/cookies-banner-preview.tsx",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. The three preference controls are local. Dismissal resets them. This does not store consent."
+  },
+  "spinner": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/spinner.mdx#L14",
+    "helperURL": "",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. This is a local HTML example; visual and interaction parity are not certified."
+  },
+  "details": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/design/(components)/details.mdx#L1",
+    "helperURL": "",
+    "revisionAction": "Retained",
+    "scopeNote": "Based on the Design illustrations. There is no paired Develop preview. This is a local HTML example; visual and interaction parity are not certified."
+  },
+  "inset-text": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/design/(components)/inset-text.mdx#L1",
+    "helperURL": "",
+    "revisionAction": "Retained",
+    "scopeNote": "Based on the Design illustrations. There is no paired Develop preview. This is a local HTML example; visual and interaction parity are not certified."
+  },
+  "task-list": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/design/(components)/task-list.mdx#L1",
+    "helperURL": "",
+    "revisionAction": "Retained",
+    "scopeNote": "Based on the Design illustrations. There is no paired Develop preview. This is a local HTML example; visual and interaction parity are not certified."
+  },
+  "carousel": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/carousel.mdx#L45",
+    "helperURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/carousel.client.tsx",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. The compiled guide bundles the images. Full HTML loads the pinned source images online."
+  },
+  "data-table": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/data-table.mdx#L23",
+    "helperURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/components/myds.tsx",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. The data is local; Edit does not change a real record."
+  },
+  "tabs": {
+    "exampleURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/content/docs/develop/(components)/tabs.mdx#L22",
+    "helperURL": "https://github.com/govtechmy/myds/blob/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/components/tabs-example.tsx",
+    "revisionAction": "Revised",
+    "scopeNote": "Based on the first Develop preview, not every variant on the page. This is a local HTML example; visual and interaction parity are not certified."
+  }
+}

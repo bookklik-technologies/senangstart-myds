@@ -1,0 +1,73 @@
+<div layout="flex col" space="g:medium-3x">
+  <section space="p:medium" visual="border-w:thin border:edge rounded:control" ss-data="{ note: '', files: [] }">
+    <div layout="flex wrap items:center justify:between" space="g:small">
+      <div>
+        <h3 visual="font:medium">Upload Required Documents</h3>
+        <p visual="text-size:small text:muted">
+          File types: JPG, PNG &amp; PDF
+          <br>
+          Max file size: 25MB
+        </p>
+      </div>
+      <button type="button" layout="inline-flex items:center" space="g:small p-x:[12px] p-y:small" visual="shadow:button rounded:control border-w:thin border:edge font:medium text:body disabled:opacity:30" ss-on:click="$refs.file.click()">
+        <ss-icon icon="arrow-up-tray" aria-hidden="true"></ss-icon>
+        Upload
+      </button>
+    </div>
+  <input type="file" hidden multiple ss-ref="file" accept="image/jpeg,image/png,application/pdf" ss-on:change="note=''; for(const f of Array.from($el.files)){if(!['image/jpeg','image/png','application/pdf'].includes(f.type))note='Choose a JPG, PNG or PDF.';else if(f.size&gt;25000000)note='Please upload file smaller than 25MB.';else files=[...files,f.name]};$el.value=''"/><p role="status" ss-show="note" ss-text="note" visual="text:error text-size:small"></p><ul layout="flex col" space="g:small"><template ss-for="(file, i) in files"><li layout="flex justify:between items:center" space="p:small g:small m-t:small" visual="border-w:thin border:edge rounded:control hover:bg:paper"><span aria-hidden="true">▤</span><span ss-text="file" space="min-w:none" visual="[overflow-wrap:anywhere] text-size:small"></span><button type="button" ss-bind:aria-label="'Remove '+file" ss-on:click="files=files.filter((v,j)=&gt;j!==i)" space="p-x:small" visual="cursor:pointer hover:text:error">×</button></li></template></ul></section>
+  <section space="p:medium" visual="border-w:thin border:edge rounded:control">
+    <div layout="flex wrap items:center justify:between" space="g:small">
+      <div>
+        <h3 visual="font:medium">Upload Required Documents</h3>
+        <p visual="text-size:small text:muted">
+          File types: JPG, PNG &amp; PDF
+          <br>
+          Max file size: 25MB
+        </p>
+      </div>
+      <button type="button" disabled="" layout="inline-flex items:center" space="g:small p-x:[12px] p-y:small" visual="shadow:button rounded:control border-w:thin border:edge font:medium text:body disabled:opacity:30">
+        <ss-icon icon="arrow-up-tray" aria-hidden="true"></ss-icon>
+        Upload
+      </button>
+    </div>
+  </section>
+  <section space="p:medium" visual="border-w:thin border:edge rounded:control" ss-data="{ note: '', files: [] }">
+    <div layout="flex wrap items:center justify:between" space="g:small">
+      <div>
+        <h3 visual="font:medium">Upload Required Documents</h3>
+        <p visual="text-size:small text:muted">
+          File types: JPG, PNG &amp; PDF
+          <br>
+          Max file size: 25MB
+        </p>
+      </div>
+      <button type="button" layout="inline-flex items:center" space="g:small p-x:[12px] p-y:small" visual="shadow:button rounded:control border-w:thin border:edge font:medium text:body disabled:opacity:30" ss-on:click="$refs.file.click()">
+        <ss-icon icon="arrow-up-tray" aria-hidden="true"></ss-icon>
+        Upload
+      </button>
+    </div>
+    <p space="p:medium m-t:small w:fit" visual="text-size:small rounded:control border-w:thin border:edge">
+      <ss-icon icon="arrow-path" aria-hidden="true"></ss-icon> Uploading…
+    </p>
+  <input type="file" hidden multiple ss-ref="file" accept="image/jpeg,image/png,application/pdf" ss-on:change="note=''; for(const f of Array.from($el.files)){if(!['image/jpeg','image/png','application/pdf'].includes(f.type))note='Choose a JPG, PNG or PDF.';else if(f.size&gt;25000000)note='Please upload file smaller than 25MB.';else files=[...files,f.name]};$el.value=''"/><p role="status" ss-show="note" ss-text="note" visual="text:error text-size:small"></p><ul layout="flex col" space="g:small"><template ss-for="(file, i) in files"><li layout="flex justify:between items:center" space="p:small g:small m-t:small" visual="border-w:thin border:edge rounded:control hover:bg:paper"><span aria-hidden="true">▤</span><span ss-text="file" space="min-w:none" visual="[overflow-wrap:anywhere] text-size:small"></span><button type="button" ss-bind:aria-label="'Remove '+file" ss-on:click="files=files.filter((v,j)=&gt;j!==i)" space="p-x:small" visual="cursor:pointer hover:text:error">×</button></li></template></ul></section>
+  <section space="p:medium" visual="border-w:thin border:edge rounded:control" ss-data="{ note: '', files: [] }">
+    <div layout="flex wrap items:center justify:between" space="g:small">
+      <div>
+        <h3 visual="font:medium">Upload Required Documents</h3>
+        <p visual="text-size:small text:muted">
+          File types: JPG, PNG &amp; PDF
+          <br>
+          Max file size: 25MB
+        </p>
+      </div>
+      <button type="button" layout="inline-flex items:center" space="g:small p-x:[12px] p-y:small" visual="shadow:button rounded:control border-w:thin border:edge font:medium text:body disabled:opacity:30" ss-on:click="$refs.file.click()">
+        <ss-icon icon="arrow-up-tray" aria-hidden="true"></ss-icon>
+        Upload
+      </button>
+    </div>
+    <p space="m-t:small" visual="text-size:small text:error">
+      Please upload file smaller than 25MB.
+    </p>
+  <input type="file" hidden multiple ss-ref="file" accept="image/jpeg,image/png,application/pdf" ss-on:change="note=''; for(const f of Array.from($el.files)){if(!['image/jpeg','image/png','application/pdf'].includes(f.type))note='Choose a JPG, PNG or PDF.';else if(f.size&gt;25000000)note='Please upload file smaller than 25MB.';else files=[...files,f.name]};$el.value=''"/><p role="status" ss-show="note" ss-text="note" visual="text:error text-size:small"></p><ul layout="flex col" space="g:small"><template ss-for="(file, i) in files"><li layout="flex justify:between items:center" space="p:small g:small m-t:small" visual="border-w:thin border:edge rounded:control hover:bg:paper"><span aria-hidden="true">▤</span><span ss-text="file" space="min-w:none" visual="[overflow-wrap:anywhere] text-size:small"></span><button type="button" ss-bind:aria-label="'Remove '+file" ss-on:click="files=files.filter((v,j)=&gt;j!==i)" space="p-x:small" visual="cursor:pointer hover:text:error">×</button></li></template></ul></section>
+</div>
+

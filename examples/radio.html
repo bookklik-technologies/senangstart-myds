@@ -1,0 +1,33 @@
+<fieldset>
+  <legend space="m-b:small" visual="font:medium">Delivery method</legend>
+  <div layout="flex col" space="g:small">
+    <label layout="flex items:center" space="g:small" visual="cursor:pointer text:body">
+      <input
+        type="radio"
+        name="radio"
+        value="0"
+        checked
+        space="w:medium h:medium"
+        visual="accent:brand"
+      />
+      Collect at the counter
+    </label>
+    <label layout="flex items:center" space="g:small" visual="cursor:pointer text:body">
+      <input
+        type="radio"
+        name="radio"
+        value="1"
+        space="w:medium h:medium"
+        visual="accent:brand"
+      />
+      Send by post
+    </label>
+  </div>
+</fieldset>
+<!-- Additional states -->
+<div space="m-t:medium g:small" layout="flex col">
+  <label layout="flex items:center" space="g:small" visual="text:muted">
+    <input type="radio" disabled space="w:[20px] h:[20px]" />
+    Unavailable
+  </label>
+</div>

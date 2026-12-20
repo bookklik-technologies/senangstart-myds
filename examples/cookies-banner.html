@@ -1,0 +1,57 @@
+<div ss-data="{ choice: '', stats: false }">
+  <div ss-show="!choice">
+    <section
+      space="p:medium"
+      visual="border-w:thin border:edge rounded:medium bg:white shadow:small"
+    >
+      <div layout="flex col" space="g:[12px]" visual="text-size:small">
+        <strong>Cookie preferences</strong>
+        <p>Essential cookies support the service. Optional analytics help improve it.</p>
+        <details>
+          <summary visual="text:brand cursor:pointer">Preferences</summary>
+          <label>
+            <input type="checkbox" ss-model="stats" />
+            Allow analytics
+          </label>
+          <button
+            type="button"
+            ss-on:click="choice = stats ? 'Analytics allowed' : 'Essential only'"
+            space="p-x:[12px] p-y:small"
+            visual="bg:white text:body border:edge hover:bg:paper font:medium rounded:control border-w:thin text-size:small cursor:pointer disabled:opacity:50"
+          >
+            Save preferences
+          </button>
+        </details>
+        <div layout="flex items:center wrap" space="g:small">
+          <button
+            type="button"
+            ss-on:click="choice = 'Analytics allowed'"
+            space="p-x:[12px] p-y:small"
+            visual="bg:brand text:white border:brand hover:bg:deep font:medium rounded:control border-w:thin text-size:small cursor:pointer disabled:opacity:50"
+          >
+            Accept all
+          </button>
+          <button
+            type="button"
+            ss-on:click="choice = 'Essential only'"
+            space="p-x:[12px] p-y:small"
+            visual="bg:white text:body border:edge hover:bg:paper font:medium rounded:control border-w:thin text-size:small cursor:pointer disabled:opacity:50"
+          >
+            Reject optional
+          </button>
+        </div>
+      </div>
+    </section>
+  </div>
+  <div ss-show="choice">
+    <p role="status" ss-text="choice"></p>
+    <button
+      type="button"
+      ss-on:click="choice = ''; stats = false"
+      space="p-x:[12px] p-y:small"
+      visual="bg:white text:body border:edge hover:bg:paper font:medium rounded:control border-w:thin text-size:small cursor:pointer disabled:opacity:50"
+    >
+      Reset
+    </button>
+  </div>
+</div>

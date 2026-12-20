@@ -1,0 +1,30 @@
+<div ss-data="{ active: true }">
+  <div ss-show="active">
+    <span
+      layout="inline-flex items:center"
+      space="g:tiny p-x:small p-y:tiny"
+      visual="text-size:small font:medium text:body border-w:thin border:edge rounded:small shadow:small"
+    >
+      Selangor
+      <button
+        type="button"
+        aria-label="Remove Selangor"
+        ss-on:click="active = false"
+        visual="cursor:pointer"
+      >
+        ×
+      </button>
+    </span>
+  </div>
+  <div ss-show="!active">
+    <button
+      type="button"
+      ss-on:click="active = true"
+      layout="inline-flex items:center justify:center"
+      space="p-x:[12px] p-y:small g:[6px]"
+      visual="bg:white border:edge text:body hover:bg:paper rounded:control border-w:thin font:medium shadow:small cursor:pointer disabled:opacity:50"
+    >
+      Add Selangor
+    </button>
+  </div>
+</div>

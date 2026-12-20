@@ -1,0 +1,42 @@
+<div layout="flex col" space="g:small">
+  <label for="ref" visual="font:medium text-size:small">State</label>
+  <select
+    id="ref"
+    space="w:full p-x:[12px] p-y:small"
+    visual="bg:white border-w:thin border:edge rounded:control text:body shadow:small focus:border:brand"
+  >
+    <option value="">Choose a state</option>
+    <option>Johor</option>
+    <option>Perak</option>
+    <option>Selangor</option>
+  </select>
+  <p id="hint" visual="text-size:small text:muted">
+    Select the state where the property is located.
+  </p>
+</div>
+<!-- Additional states -->
+<div space="m-t:medium g:small" layout="flex col">
+  <label>
+    Grouped offices
+    <select
+      space="w:full min-w:none p-x:[12px] p-y:small"
+      visual="border-w:thin border:edge rounded:control bg:wash text:muted"
+    >
+      <optgroup label="Central">
+        <option>Petaling Jaya</option>
+        <option>Shah Alam</option>
+      </optgroup>
+      <optgroup label="Northern"><option>Ipoh</option></optgroup>
+    </select>
+  </label>
+  <label visual="text-size:small text:muted">
+    Unavailable example
+    <select
+      disabled
+      space="w:full min-w:none p-x:[12px] p-y:small"
+      visual="border-w:thin border:edge rounded:control bg:wash text:muted"
+    >
+      <option>Unavailable</option>
+    </select>
+  </label>
+</div>

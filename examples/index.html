@@ -1,0 +1,79 @@
+<article
+  ss-data="{ sent: false }"
+  layout="flex col"
+  space="g:medium p:medium-3x"
+  visual="border-w:thin border:edge rounded:medium shadow:small"
+>
+  <div layout="flex wrap justify:between items:center" space="g:small">
+    <h2 visual="font:[Poppins,sans-serif] font:strong text-size:big">Parking permit</h2>
+    <div ss-show="!sent">
+      <span
+        space="p-x:small p-y:[3px]"
+        visual="text-size:small font:medium text:warning bg:cream border-w:thin border:warning/20 rounded:round"
+      >
+        Draft
+      </span>
+    </div>
+    <div ss-show="sent">
+      <span
+        space="p-x:small p-y:[3px]"
+        visual="text-size:small font:medium text:success bg:mint border-w:thin border:success/20 rounded:round"
+      >
+        Submitted
+      </span>
+    </div>
+  </div>
+  <dl visual="text-size:small">
+    <div
+      layout="flex wrap justify:between"
+      space="p-y:[12px] g:small"
+      visual="border-b-w:thin border:edge"
+    >
+      <dt visual="text:muted">Local authority</dt>
+      <dd visual="font:medium">Petaling Jaya</dd>
+    </div>
+    <div
+      layout="flex wrap justify:between"
+      space="p-y:[12px] g:small"
+      visual="border-b-w:thin border:edge"
+    >
+      <dt visual="text:muted">Duration</dt>
+      <dd visual="font:medium">30 days</dd>
+    </div>
+    <div layout="flex wrap justify:between" space="p-y:[12px] g:small">
+      <dt visual="text:muted">Amount due</dt>
+      <dd visual="font:medium">RM 25.00</dd>
+    </div>
+  </dl>
+  <div ss-show="!sent">
+    <button
+      type="button"
+      ss-on:click="sent = true"
+      layout="inline-flex items:center justify:center"
+      space="p-x:[12px] p-y:small g:[6px]"
+      visual="bg:brand border:brand text:white hover:bg:deep rounded:control border-w:thin font:medium shadow:small cursor:pointer disabled:opacity:50"
+    >
+      Submit application
+      <ss-icon aria-hidden="true" icon="arrow-right"></ss-icon>
+    </button>
+  </div>
+  <div
+    ss-show="sent"
+    role="status"
+    space="p:[12px]"
+    visual="bg:mint text:success rounded:control"
+  >
+    Sample submitted. No data was sent.
+  </div>
+  <div ss-show="sent">
+    <button
+      type="button"
+      ss-on:click="sent = false"
+      layout="inline-flex items:center justify:center"
+      space="p-x:[12px] p-y:small g:[6px]"
+      visual="bg:white border:edge text:body hover:bg:paper rounded:control border-w:thin font:medium shadow:small cursor:pointer disabled:opacity:50"
+    >
+      Reset example
+    </button>
+  </div>
+</article>

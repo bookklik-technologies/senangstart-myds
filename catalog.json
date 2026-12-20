@@ -1,0 +1,1212 @@
+[
+  {
+    "id": "index",
+    "title": "Service application",
+    "desc": "A complete review step combining a summary list, status tag and confirmation message. Try submitting the sample.",
+    "tip": "The confirmation changes local state only. Connect a real form to your own service and show success only after the server confirms receipt.",
+    "group": "Patterns",
+    "ref": "summary-list"
+  },
+  {
+    "id": "colour",
+    "title": "Colour tokens",
+    "desc": "The light palette maps MYDS primitives to short semantic names.",
+    "tip": "Use brand for actions and ink for ordinary text. Preserve the written status alongside every colour cue.",
+    "group": "Foundations",
+    "ref": "theme"
+  },
+  {
+    "id": "type",
+    "title": "Typography",
+    "desc": "Poppins headings distinguish page titles from Inter body copy.",
+    "tip": "Keep heading levels in document order. Adjust the visual size independently with text-size.",
+    "group": "Foundations",
+    "ref": "theme"
+  },
+  {
+    "id": "button",
+    "title": "Button",
+    "desc": "Use one primary action per decision. Reserve red for destructive actions.",
+    "tip": "These buttons demonstrate appearance only. Use type=\"submit\" for a form submission or attach an action to a regular button.",
+    "group": "Actions",
+    "ref": "button",
+    "kind": "Visual",
+    "variants": "Primary and danger fill/outline/ghost, default outline/ghost, S/M/L, icon, counter",
+    "states": "Resting, hover, focus, disabled",
+    "gap": "Representative combinations, not every size × variant × state. Buttons have no service action.",
+    "design": [
+      "button"
+    ],
+    "develop": [
+      "button"
+    ],
+    "topics": [
+      "Variant",
+      "Size",
+      "With Icon",
+      "Icon Only",
+      "With Counter",
+      "Type",
+      "Appearance state",
+      "Leading & Trailing icon",
+      "Counter",
+      "Icon only"
+    ]
+  },
+  {
+    "id": "link",
+    "title": "Link",
+    "desc": "Use links to navigate, not to change local state.",
+    "tip": "Give each link a meaningful destination. The example opens the project reference in a new tab.",
+    "group": "Actions",
+    "ref": "link",
+    "kind": "Native",
+    "variants": "Primary underlined external link",
+    "states": "Default, hover, keyboard focus",
+    "gap": "No custom router behaviour.",
+    "design": [],
+    "develop": [
+      "link"
+    ],
+    "topics": [
+      "Using asChild for Custom Links",
+      "Open in a New Tab",
+      "Primary",
+      "Underline"
+    ]
+  },
+  {
+    "id": "pill",
+    "title": "Filter pill",
+    "desc": "A compact selector for narrowing a results list.",
+    "tip": "The remove button has an explicit label so its purpose is clear without the × symbol.",
+    "group": "Actions",
+    "ref": "pill",
+    "kind": "Actions",
+    "variants": "Removable medium filter",
+    "states": "Applied, removed, restored",
+    "gap": "Small, large and disabled examples omitted.",
+    "design": [
+      "pill"
+    ],
+    "develop": [
+      "pill"
+    ],
+    "topics": [
+      "Size",
+      "With Trailing \"x\" Button",
+      "Disabled",
+      "Trailing icon"
+    ]
+  },
+  {
+    "id": "input",
+    "title": "Text input",
+    "desc": "A labelled field with a persistent hint.",
+    "tip": "Keep the label visible. Change the example IDs when reusing a field more than once.",
+    "group": "Forms",
+    "ref": "input",
+    "kind": "Native",
+    "variants": "Label, hint, error, unavailable",
+    "states": "Empty, focus, filled, invalid, disabled",
+    "gap": "No icon, addon or editor variants. Error is illustrative.",
+    "design": [
+      "text-input"
+    ],
+    "develop": [
+      "input"
+    ],
+    "topics": [
+      "Size",
+      "Disabled",
+      "Uncontrolled vs Controlled State",
+      "Input Icon",
+      "Input Addons",
+      "Text input",
+      "Type",
+      "State",
+      "Error state",
+      "Leading & Trailing icon",
+      "Text input group",
+      "Hint text",
+      "Hint order",
+      "WYSIWYG editor",
+      "Responsive view",
+      "Desktop",
+      "Mobile",
+      "Button type",
+      "Button state",
+      "Add inline link usage",
+      "Edit inline link usage"
+    ]
+  },
+  {
+    "id": "select",
+    "title": "Select",
+    "desc": "A native single-choice list.",
+    "tip": "Keep the label visible. Change the example IDs when reusing a field more than once.",
+    "group": "Forms",
+    "ref": "select",
+    "kind": "Native",
+    "variants": "Single, grouped, unavailable",
+    "states": "Placeholder, chosen, disabled",
+    "gap": "Browser menu, not a custom multiselect with header or footer.",
+    "design": [
+      "select"
+    ],
+    "develop": [
+      "select"
+    ],
+    "topics": [
+      "Size",
+      "Variant",
+      "Disabled",
+      "Grouped Options",
+      "With Header",
+      "With Footer",
+      "Multiple",
+      "Custom Value Display",
+      "Select button",
+      "Type",
+      "State",
+      "Counter",
+      "Icon only",
+      "Select menu",
+      "Menu list type",
+      "Menu list state",
+      "Dropdown menu",
+      "Grouped menu items",
+      "Dropdown menu size"
+    ]
+  },
+  {
+    "id": "textarea",
+    "title": "Textarea",
+    "desc": "A longer response with a live character count.",
+    "tip": "Keep the label visible. Change the example IDs when reusing a field more than once.",
+    "group": "Forms",
+    "ref": "textarea",
+    "kind": "Native + Actions",
+    "variants": "Multiline with live count",
+    "states": "Empty, typing, 200-character limit, disabled",
+    "gap": "One size. See Character count for over-limit behaviour.",
+    "design": [],
+    "develop": [
+      "text-area"
+    ],
+    "topics": [
+      "Size",
+      "Disabled"
+    ]
+  },
+  {
+    "id": "date-field",
+    "title": "Date field",
+    "desc": "A date entry with the browser’s own calendar.",
+    "tip": "Keep the label visible. Change the example IDs when reusing a field more than once.",
+    "group": "Forms",
+    "ref": "date-field",
+    "kind": "Native",
+    "variants": "Single date with hint",
+    "states": "Empty, entered, disabled",
+    "gap": "Native control rather than custom segmented input. Invalid presentation follows the browser.",
+    "design": [
+      "date-field"
+    ],
+    "develop": [
+      "date-field"
+    ],
+    "topics": [
+      "Size",
+      "Uncontrolled vs Controlled State",
+      "Disabled",
+      "Invalid",
+      "Field highlight",
+      "State",
+      "Error"
+    ]
+  },
+  {
+    "id": "validation",
+    "title": "Validation",
+    "desc": "Pair a clear error with a specific correction.",
+    "tip": "This is an example of the error state. Clear aria-invalid and the message when the value becomes valid.",
+    "group": "Forms",
+    "ref": "input"
+  },
+  {
+    "id": "radio",
+    "title": "Radio group",
+    "desc": "Choose one delivery option.",
+    "tip": "Native inputs preserve keyboard selection. The fieldset gives the choices a shared accessible name.",
+    "group": "Forms",
+    "ref": "radio",
+    "kind": "Native",
+    "variants": "Two sizes with labels",
+    "states": "Selected, unselected, disabled",
+    "gap": "No hint text variant or controlled API.",
+    "design": [
+      "radio"
+    ],
+    "develop": [
+      "radio"
+    ],
+    "topics": [
+      "Size",
+      "Disabled",
+      "Controlled Component",
+      "State",
+      "Checked",
+      "Radio group",
+      "Label Size",
+      "Hint text"
+    ]
+  },
+  {
+    "id": "checkbox",
+    "title": "Checkbox",
+    "desc": "Choose one or more notification channels.",
+    "tip": "Native inputs preserve keyboard selection. The fieldset gives the choices a shared accessible name.",
+    "group": "Forms",
+    "ref": "checkbox",
+    "kind": "Native",
+    "variants": "Two sizes with labels",
+    "states": "Checked, unchecked, disabled",
+    "gap": "No mixed selection or indeterminate state.",
+    "design": [
+      "checkbox"
+    ],
+    "develop": [
+      "checkbox"
+    ],
+    "topics": [
+      "Size",
+      "Uncontrolled vs Controlled State",
+      "Disabled",
+      "Indeterminate",
+      "State",
+      "Property",
+      "Checked",
+      "Label size",
+      "Hint text"
+    ]
+  },
+  {
+    "id": "tag",
+    "title": "Status tag",
+    "desc": "Compact, non-interactive labels for application states.",
+    "tip": "Use a verb or short phrase that makes the state clear without colour.",
+    "group": "Feedback",
+    "ref": "tag",
+    "kind": "Visual",
+    "variants": "Four semantic pills, neutral dot",
+    "states": "Static status",
+    "gap": "No full size and shape grid.",
+    "design": [
+      "tag"
+    ],
+    "develop": [
+      "tag"
+    ],
+    "topics": [
+      "Variant",
+      "Size",
+      "Mode",
+      "Dot",
+      "Status tag type",
+      "Style",
+      "Status dot (Optional)"
+    ]
+  },
+  {
+    "id": "callout",
+    "title": "Callout",
+    "desc": "Highlight information that affects the next step.",
+    "tip": "Keep persistent guidance in the reading order. Reserve role=\"alert\" for newly triggered urgent errors.",
+    "group": "Feedback",
+    "ref": "callout",
+    "kind": "Visual",
+    "variants": "Info, success, warning, danger",
+    "states": "Persistent messages",
+    "gap": "No close action or footer buttons.",
+    "design": [
+      "callout"
+    ],
+    "develop": [
+      "callout"
+    ],
+    "topics": [
+      "Variant",
+      "Layout",
+      "Dismissible",
+      "Type",
+      "Close Icon",
+      "Action Buttons",
+      "Forms",
+      "Page"
+    ]
+  },
+  {
+    "id": "toast",
+    "title": "Toast",
+    "desc": "A dismissible acknowledgement after a local action.",
+    "tip": "The message stays visible until dismissed. The demo does not save any data.",
+    "group": "Feedback",
+    "ref": "toast",
+    "kind": "Actions",
+    "variants": "Single dismissible notice",
+    "states": "Hidden, visible, dismissed",
+    "gap": "Inline placement; no queue, auto-dismissal, progress or other severity styles.",
+    "design": [
+      "toast"
+    ],
+    "develop": [
+      "toast"
+    ],
+    "topics": [
+      "Variant",
+      "Type",
+      "Close icon state",
+      "Toast location",
+      "Toast with Progress Bar"
+    ]
+  },
+  {
+    "id": "accordion",
+    "title": "Accordion",
+    "desc": "Let visitors expand only the answers they need.",
+    "tip": "Native details and summary support keyboard operation without extra scripts.",
+    "group": "Content & navigation",
+    "ref": "accordion",
+    "kind": "Native",
+    "variants": "Multiple open disclosures",
+    "states": "Collapsed, expanded, hover",
+    "gap": "No single-open enforcement or disabled item.",
+    "design": [
+      "accordion"
+    ],
+    "develop": [
+      "accordion"
+    ],
+    "topics": [
+      "Type",
+      "Collapsible",
+      "Disabled",
+      "State"
+    ]
+  },
+  {
+    "id": "breadcrumb",
+    "title": "Breadcrumb",
+    "desc": "Show where the current page sits in a service.",
+    "tip": "Replace the sample fragment links with real routes. Mark the current page with aria-current.",
+    "group": "Content & navigation",
+    "ref": "breadcrumb",
+    "kind": "Visual",
+    "variants": "Three levels with current page",
+    "states": "Current, hover",
+    "gap": "No ellipsis or automatic truncation. Example links only.",
+    "design": [
+      "breadcrumb"
+    ],
+    "develop": [
+      "breadcrumb"
+    ],
+    "topics": [
+      "Variant",
+      "Link vs Page",
+      "Ellipsis Crumb",
+      "Hover state",
+      "Wrapper",
+      "Limit title length"
+    ]
+  },
+  {
+    "id": "pagination",
+    "title": "Pagination",
+    "desc": "Browse three sample pages with an active page indicator.",
+    "tip": "The counter changes locally using Actions. For server-side results use real page links instead.",
+    "group": "Content & navigation",
+    "ref": "pagination",
+    "kind": "Actions",
+    "variants": "Previous, next, page counter",
+    "states": "First, middle, last, disabled boundaries",
+    "gap": "No numbered links, ellipses or remote requests.",
+    "design": [
+      "pagination"
+    ],
+    "develop": [
+      "pagination"
+    ],
+    "topics": [
+      "AutoPagination Types",
+      "Pagination Configurations",
+      "Type",
+      "Previous & Next button",
+      "Pagination numbers"
+    ]
+  },
+  {
+    "id": "summary-list",
+    "title": "Summary list",
+    "desc": "Review key details before confirmation.",
+    "tip": "Use a description list for key–value pairs. Pairs wrap on narrow screens.",
+    "group": "Content & navigation",
+    "ref": "summary-list",
+    "kind": "Visual",
+    "variants": "Three term–value rows",
+    "states": "Resting, narrow wrapping",
+    "gap": "No edit links or extra details slot.",
+    "design": [
+      "summary-list"
+    ],
+    "develop": [
+      "summarylist"
+    ],
+    "topics": [
+      "Main Wrapper: SummaryList",
+      "1. SummaryListHeader",
+      "2. SummaryListBody",
+      "2.1 SummaryListRow",
+      "2.1.1 SummaryListTerm",
+      "2.1.2 SummaryListDetail",
+      "2.1.3 SummaryListAction",
+      "2.1.4 SummaryListAddition"
+    ]
+  },
+  {
+    "id": "table",
+    "title": "Table",
+    "desc": "Compare records by date and application status.",
+    "tip": "Keep the column headers and caption. The overflow wrapper preserves the table at narrow widths.",
+    "group": "Content & navigation",
+    "ref": "table",
+    "kind": "Visual",
+    "variants": "Caption, headers, status column",
+    "states": "Populated, horizontal overflow",
+    "gap": "See Data table for sorting and empty state. No skeleton, merged cells or totals.",
+    "design": [
+      "table"
+    ],
+    "develop": [
+      "table"
+    ],
+    "topics": [
+      "Basic Table",
+      "Row Span and Col Span",
+      "With Footer",
+      "Skeleton Loading",
+      "Empty Table",
+      "Expand column",
+      "Sort column"
+    ]
+  },
+  {
+    "id": "dialog",
+    "title": "Dialog",
+    "desc": "Show details without leaving the current task.",
+    "tip": "Show details without leaving the current task. Uses the browser modal and focus handling. No alternate alignments or custom backdrop. Confirmation affects this sample only.",
+    "group": "Overlays",
+    "variants": "Information • bordered",
+    "states": "Open, Escape, close",
+    "gap": "Uses the browser modal and focus handling. No alternate alignments or custom backdrop. Confirmation affects this sample only.",
+    "kind": "Native + Actions",
+    "ref": "dialog",
+    "design": [],
+    "develop": [
+      "dialog"
+    ],
+    "topics": [
+      "Trigger",
+      "Uncontrolled vs Controlled State",
+      "Dismissible",
+      "Border",
+      "Alignment",
+      "Action"
+    ]
+  },
+  {
+    "id": "alert-dialog",
+    "title": "Alert dialog",
+    "desc": "Ask for confirmation before discarding work.",
+    "tip": "Ask for confirmation before discarding work. Uses the browser modal and focus handling. No alternate alignments or custom backdrop. Confirmation affects this sample only.",
+    "group": "Overlays",
+    "variants": "Destructive • cancel first",
+    "states": "Open, Escape, cancel, confirm",
+    "gap": "Uses the browser modal and focus handling. No alternate alignments or custom backdrop. Confirmation affects this sample only.",
+    "kind": "Native + Actions",
+    "ref": "alert-dialog",
+    "design": [
+      "alert-dialog"
+    ],
+    "develop": [
+      "alert-dialog"
+    ],
+    "topics": [
+      "Variant",
+      "Trigger",
+      "Uncontrolled vs Controlled State",
+      "Dismissible",
+      "Alignment",
+      "Action",
+      "Size",
+      "Desktop/Tablet",
+      "Mobile",
+      "Section",
+      "Header",
+      "Footer",
+      "Footer Layout",
+      "Footer Alignment",
+      "Forms",
+      "Alerts"
+    ]
+  },
+  {
+    "id": "dropdown",
+    "title": "Dropdown",
+    "desc": "Offer a short list of document actions.",
+    "tip": "Offer a short list of document actions. Disclosure, not a full ARIA menu. No arrow-key roving or automatic placement.",
+    "group": "Overlays",
+    "variants": "Action list • disabled item",
+    "states": "Open, select, close, unavailable",
+    "gap": "Disclosure, not a full ARIA menu. No arrow-key roving or automatic placement.",
+    "kind": "Actions",
+    "ref": "dropdown",
+    "design": [],
+    "develop": [
+      "dropdown"
+    ],
+    "topics": [
+      "Trigger",
+      "Uncontrolled vs Controlled State",
+      "With Icon",
+      "Variant",
+      "Disabled",
+      "Alignment",
+      "Side"
+    ]
+  },
+  {
+    "id": "tooltip",
+    "title": "Tooltip",
+    "desc": "Reveal short supporting text by hovering or focusing the trigger.",
+    "tip": "Reveal short supporting text by hovering or focusing the trigger. Fixed placement; no collision detection. Use inline text for essential instructions.",
+    "group": "Overlays",
+    "variants": "Below • left aligned",
+    "states": "Hover, focus, blur, pointer exit, Escape",
+    "gap": "Fixed placement; no collision detection. Use inline text for essential instructions.",
+    "kind": "Actions",
+    "ref": "tooltip",
+    "design": [
+      "tooltip"
+    ],
+    "develop": [
+      "tooltip"
+    ],
+    "topics": [
+      "Controlled Component",
+      "Tooltip Content Placement",
+      "Minimum trigger size",
+      "Tooltip direction",
+      "Tooltip alignment",
+      "Description length",
+      "Small trigger area",
+      "Large trigger area"
+    ]
+  },
+  {
+    "id": "label",
+    "title": "Label",
+    "desc": "Associate a visible label with its field.",
+    "tip": "Associate a visible label with its field. Use unique IDs. Slot composition is not reproduced.",
+    "group": "Forms",
+    "variants": "Small required • medium optional",
+    "states": "Click to focus, required, optional",
+    "gap": "Use unique IDs. Slot composition is not reproduced.",
+    "kind": "Native",
+    "ref": "label",
+    "design": [],
+    "develop": [
+      "label"
+    ],
+    "topics": [
+      "Size",
+      "Using as Slot"
+    ]
+  },
+  {
+    "id": "password-input",
+    "title": "Password input",
+    "desc": "Show or hide a fictional sample value.",
+    "tip": "Show or hide a fictional sample value. Use only the sample value. This read-only visual example does not accept or store credentials.",
+    "group": "Forms",
+    "variants": "Trailing show/hide control",
+    "states": "Masked, revealed, disabled",
+    "gap": "Use only the sample value. This read-only visual example does not accept or store credentials.",
+    "kind": "Actions",
+    "ref": "password-input",
+    "design": [
+      "password-input"
+    ],
+    "develop": [],
+    "topics": [
+      "Show/Hide icon trigger area",
+      "State",
+      "Size"
+    ]
+  },
+  {
+    "id": "input-otp",
+    "title": "One-time code",
+    "desc": "Illustrate six verification slots using fictional digits.",
+    "tip": "Illustrate six verification slots using fictional digits. Visual sample only: no code entry, paste, verification or automatic focus movement.",
+    "group": "Forms",
+    "variants": "Six slots • invalid • disabled",
+    "states": "Empty, filled, invalid, disabled",
+    "gap": "Visual sample only: no code entry, paste, verification or automatic focus movement.",
+    "kind": "Visual",
+    "ref": "input-otp",
+    "design": [],
+    "develop": [
+      "input-otp"
+    ],
+    "topics": [
+      "Invalid",
+      "Disabled",
+      "Controlled Component",
+      "Using the pattern Prop"
+    ]
+  },
+  {
+    "id": "character-count",
+    "title": "Character count",
+    "desc": "Type a short note. The counter changes at 10 remaining and again below zero.",
+    "tip": "Type a short note. The counter changes at 10 remaining and again below zero. Uses string length rather than grapheme counting. The sample button never submits.",
+    "group": "Forms",
+    "variants": "40-character limit",
+    "states": "Normal, warning, exceeded, blocked",
+    "gap": "Uses string length rather than grapheme counting. The sample button never submits.",
+    "kind": "Actions",
+    "ref": "character-count",
+    "design": [
+      "character-count"
+    ],
+    "develop": [],
+    "topics": [
+      "State"
+    ]
+  },
+  {
+    "id": "file-upload",
+    "title": "File upload",
+    "desc": "Choose a local PDF or image. Only the browser displays its name.",
+    "tip": "Choose a local PDF or image. Only the browser displays its name. No upload, drag zone, progress or thumbnail. File type hints do not validate file contents.",
+    "group": "Forms",
+    "variants": "Single file • PDF or image",
+    "states": "Empty, chosen, disabled",
+    "gap": "No upload, drag zone, progress or thumbnail. File type hints do not validate file contents.",
+    "kind": "Native",
+    "ref": "file-upload",
+    "design": [
+      "file-upload"
+    ],
+    "develop": [],
+    "topics": [
+      "File preview",
+      "State",
+      "Loading",
+      "File upload"
+    ]
+  },
+  {
+    "id": "search-bar",
+    "title": "Search bar",
+    "desc": "Search the two sample services. Try “permit” or “tax”.",
+    "tip": "Search the two sample services. Try “permit” or “tax”. Local text filtering, not a predictive combobox or remote query.",
+    "group": "Forms",
+    "variants": "Search field • clear action",
+    "states": "Empty, matching, no results, clear",
+    "gap": "Local text filtering, not a predictive combobox or remote query.",
+    "kind": "Actions",
+    "ref": "search-bar",
+    "design": [
+      "search-bar"
+    ],
+    "develop": [
+      "search-bar"
+    ],
+    "topics": [
+      "Size",
+      "Clear Button",
+      "Hint",
+      "Show Search Results or Suggestions",
+      "Controlled Component",
+      "States",
+      "Search result dropdown"
+    ]
+  },
+  {
+    "id": "date-picker",
+    "title": "Date picker",
+    "desc": "Choose a day in the 2027 booking year.",
+    "tip": "Choose a day in the 2027 booking year. Native calendar; locale, month and year navigation depend on the browser. Not the MYDS calendar grid.",
+    "group": "Forms",
+    "variants": "Bounded single date",
+    "states": "Empty, selected, cleared, disabled",
+    "gap": "Native calendar; locale, month and year navigation depend on the browser. Not the MYDS calendar grid.",
+    "kind": "Native + Actions",
+    "ref": "date-picker",
+    "design": [
+      "date-picker"
+    ],
+    "develop": [
+      "date-picker"
+    ],
+    "topics": [
+      "Size",
+      "Uncontrolled vs Controlled State",
+      "Disabled",
+      "Maximum and Minimum Year",
+      "Year Sort Order",
+      "Locale",
+      "Month and Year picker",
+      "Navigate in between views",
+      "Language",
+      "Single date selection",
+      "Range date selection"
+    ]
+  },
+  {
+    "id": "daterange-picker",
+    "title": "Date range picker",
+    "desc": "Compare start and end dates before continuing.",
+    "tip": "Compare start and end dates before continuing. Two native fields instead of a shared range calendar. No custom locale picker.",
+    "group": "Forms",
+    "variants": "Paired native dates",
+    "states": "Incomplete, reversed, valid",
+    "gap": "Two native fields instead of a shared range calendar. No custom locale picker.",
+    "kind": "Native + Actions",
+    "ref": "daterange-picker",
+    "design": [],
+    "develop": [
+      "daterange-picker"
+    ],
+    "topics": [
+      "Size",
+      "Uncontrolled vs Controlled State",
+      "Disabled",
+      "Maximum and Minimum Year",
+      "Year Sort Order",
+      "Locale"
+    ]
+  },
+  {
+    "id": "toggle",
+    "title": "Switch / Toggle",
+    "desc": "Enable a notification preference.",
+    "tip": "Enable a notification preference. The Design Switch and Develop Toggle describe one binary control. Design also lists toggle without a separate English page.",
+    "group": "Forms",
+    "variants": "Medium • large • disabled",
+    "states": "On, off, disabled, keyboard",
+    "gap": "The Design Switch and Develop Toggle describe one binary control. Design also lists toggle without a separate English page.",
+    "kind": "Actions",
+    "ref": "toggle",
+    "design": [
+      "switch",
+      "toggle"
+    ],
+    "develop": [
+      "toggle"
+    ],
+    "topics": [
+      "Size",
+      "Disabled",
+      "Controlled Toggle",
+      "Uncontrolled Toggle",
+      "State",
+      "Checked",
+      "Toggle group",
+      "Label size"
+    ]
+  },
+  {
+    "id": "masthead",
+    "title": "Masthead",
+    "desc": "Explain how visitors can identify a government website.",
+    "tip": "Explain how visitors can identify a government website. Demonstration only. No government insignia or claim of official status.",
+    "group": "Service navigation",
+    "variants": "Compact disclosure",
+    "states": "Collapsed, expanded",
+    "gap": "Demonstration only. No government insignia or claim of official status.",
+    "kind": "Native",
+    "ref": "masthead",
+    "design": [],
+    "develop": [
+      "masthead"
+    ],
+    "topics": []
+  },
+  {
+    "id": "navbar",
+    "title": "Navbar",
+    "desc": "MYDS navigation with menu links, search, theme and language controls.",
+    "tip": "In the replica, Menu Dropdown opens four links. The preview uses local destinations and switches to desktop navigation at 768px so it fits in the guide. The usage example is a separate compact menu.",
+    "group": "Service navigation",
+    "variants": "Brand • menu • links",
+    "states": "Open, closed, current",
+    "gap": "The usage example is a compact menu. The replica uses local links, menu search and an earlier desktop breakpoint for embedded previews.",
+    "kind": "Native",
+    "ref": "navbar",
+    "design": [],
+    "develop": [
+      "navbar"
+    ],
+    "topics": [
+      "Navbar Logo",
+      "Navbar Menu",
+      "Navbar Action"
+    ]
+  },
+  {
+    "id": "footer-logo",
+    "title": "Footer logo",
+    "desc": "Pair a service mark with its full name.",
+    "tip": "Pair a service mark with its full name. Uses a fictional text mark rather than an official crest or agency artwork.",
+    "group": "Service navigation",
+    "variants": "Monogram • wordmark",
+    "states": "Resting",
+    "gap": "Uses a fictional text mark rather than an official crest or agency artwork.",
+    "kind": "Visual",
+    "ref": "footer-logo",
+    "design": [],
+    "develop": [
+      "footer-logo"
+    ],
+    "topics": []
+  },
+  {
+    "id": "footer",
+    "title": "Footer",
+    "desc": "Group help, contact and policy links below a service.",
+    "tip": "Group help, contact and policy links below a service. Example links are placeholders. No official branding or social media accounts.",
+    "group": "Service navigation",
+    "variants": "Identity • links • site information",
+    "states": "Resting, link hover",
+    "gap": "Example links are placeholders. No official branding or social media accounts.",
+    "kind": "Visual",
+    "ref": "footer",
+    "design": [],
+    "develop": [
+      "footer"
+    ],
+    "topics": [
+      "FooterSection",
+      "SiteInfo",
+      "SiteLinkGroup"
+    ]
+  },
+  {
+    "id": "backlink",
+    "title": "Back link",
+    "desc": "Point to the preceding step using a descriptive destination.",
+    "tip": "Point to the preceding step using a descriptive destination. Replace the fragment with your previous page URL. Does not invoke browser history.",
+    "group": "Service navigation",
+    "variants": "Arrow + label",
+    "states": "Resting, hover, focus",
+    "gap": "Replace the fragment with your previous page URL. Does not invoke browser history.",
+    "kind": "Native",
+    "ref": "backlink",
+    "design": [
+      "backlink"
+    ],
+    "develop": [],
+    "topics": [
+      "State"
+    ]
+  },
+  {
+    "id": "skiplink",
+    "title": "Skip link",
+    "desc": "Press Tab inside the preview to reveal the shortcut, then Enter to focus the heading.",
+    "tip": "Press Tab inside the preview to reveal the shortcut, then Enter to focus the heading. Place first in the page tab order. The short demo skips one link.",
+    "group": "Service navigation",
+    "variants": "Keyboard shortcut",
+    "states": "Hidden, focused, destination",
+    "gap": "Place first in the page tab order. The short demo skips one link.",
+    "kind": "Native",
+    "ref": "skiplink",
+    "design": [
+      "skip-link"
+    ],
+    "develop": [
+      "skiplink"
+    ],
+    "topics": [
+      "What if user continue to press TAB?",
+      "Press TAB → Enter",
+      "Press TAB → TAB → TAB .."
+    ]
+  },
+  {
+    "id": "theme-switch",
+    "title": "Theme switch",
+    "desc": "Change only the preview panel between light and dark.",
+    "tip": "Change only the preview panel between light and dark. Local preview only. No system preference, persistence or site-wide dark mode.",
+    "group": "Service navigation",
+    "variants": "Toggle with sample surface",
+    "states": "Light, dark",
+    "gap": "Local preview only. No system preference, persistence or site-wide dark mode.",
+    "kind": "Actions",
+    "ref": "theme-switch",
+    "design": [],
+    "develop": [
+      "theme-switch"
+    ],
+    "topics": [
+      "As Toggle",
+      "As Select",
+      "Custom Themes"
+    ]
+  },
+  {
+    "id": "announcebar",
+    "title": "Announcement bar",
+    "desc": "Keep brief service updates close to the top of a page.",
+    "tip": "Keep brief service updates close to the top of a page. Separate example announcements, not a rotating feed.",
+    "group": "Feedback",
+    "variants": "Primary, neutral, success, warning, danger",
+    "states": "Static notices",
+    "gap": "Separate example announcements, not a rotating feed.",
+    "kind": "Visual",
+    "ref": "announcebar",
+    "design": [],
+    "develop": [
+      "announcebar"
+    ],
+    "topics": [
+      "Variant"
+    ]
+  },
+  {
+    "id": "phase-banner",
+    "title": "Phase banner",
+    "desc": "Describe the maturity of a service and provide a feedback route.",
+    "tip": "Describe the maturity of a service and provide a feedback route. Replace the feedback links. Sticky placement is not demonstrated.",
+    "group": "Feedback",
+    "variants": "Alpha, beta, maintenance",
+    "states": "Responsive wrapping",
+    "gap": "Replace the feedback links. Sticky placement is not demonstrated.",
+    "kind": "Visual",
+    "ref": "phase-banner",
+    "design": [
+      "phase-banner"
+    ],
+    "develop": [],
+    "topics": [
+      "Responsive view",
+      "Status type",
+      "Placement"
+    ]
+  },
+  {
+    "id": "panel",
+    "title": "Panel",
+    "desc": "Summarise the outcome of a transaction.",
+    "tip": "Summarise the outcome of a transaction. Static transaction examples. No live status updates.",
+    "group": "Feedback",
+    "variants": "Information, success, warning, danger",
+    "states": "Four outcome messages",
+    "gap": "Static transaction examples. No live status updates.",
+    "kind": "Visual",
+    "ref": "panel",
+    "design": [
+      "panel"
+    ],
+    "develop": [],
+    "topics": [
+      "Colour",
+      "Informational Blue",
+      "Success Green",
+      "Warning Yellow",
+      "Danger Red"
+    ]
+  },
+  {
+    "id": "cookies-banner",
+    "title": "Cookies banner",
+    "desc": "Let visitors choose optional analytics without enabling anything.",
+    "tip": "Let visitors choose optional analytics without enabling anything. Does not set cookies or persist consent. Connect a consent manager before deployment.",
+    "group": "Feedback",
+    "variants": "Accept, reject, preferences",
+    "states": "Initial, preferences, decision, reset",
+    "gap": "Does not set cookies or persist consent. Connect a consent manager before deployment.",
+    "kind": "Actions",
+    "ref": "cookies-banner",
+    "design": [
+      "cookies-banner"
+    ],
+    "develop": [
+      "cookies-banner"
+    ],
+    "topics": [
+      "Uncontrolled vs Controlled State",
+      "Preference Call-to-Action (CTA)",
+      "State",
+      "Mobile view",
+      "Cookie banner location"
+    ]
+  },
+  {
+    "id": "spinner",
+    "title": "Spinner",
+    "desc": "Signal that a task is still running.",
+    "tip": "Signal that a task is still running. No real request. Stop the indicator when the task ends.",
+    "group": "Feedback",
+    "variants": "Small, medium, large",
+    "states": "Loading, hidden",
+    "gap": "No real request. Stop the indicator when the task ends.",
+    "kind": "Actions",
+    "ref": "spinner",
+    "design": [],
+    "develop": [
+      "spinner"
+    ],
+    "topics": [
+      "Variants",
+      "Size",
+      "Show"
+    ]
+  },
+  {
+    "id": "details",
+    "title": "Details",
+    "desc": "Hide optional guidance in a single native disclosure.",
+    "tip": "Hide optional guidance in a single native disclosure. Unlike the accordion group, this is one standalone disclosure.",
+    "group": "Content & navigation",
+    "variants": "One disclosure",
+    "states": "Collapsed, expanded",
+    "gap": "Unlike the accordion group, this is one standalone disclosure.",
+    "kind": "Native",
+    "ref": "details",
+    "design": [
+      "details"
+    ],
+    "develop": [],
+    "topics": [
+      "State"
+    ]
+  },
+  {
+    "id": "inset-text",
+    "title": "Inset text",
+    "desc": "Separate important instructions and attributed quotations from body text.",
+    "tip": "Separate important instructions and attributed quotations from body text. Static copy; the quotation is illustrative.",
+    "group": "Content & navigation",
+    "variants": "Instruction, block quote",
+    "states": "Resting",
+    "gap": "Static copy; the quotation is illustrative.",
+    "kind": "Visual",
+    "ref": "inset-text",
+    "design": [
+      "inset-text"
+    ],
+    "develop": [],
+    "topics": [
+      "Type"
+    ]
+  },
+  {
+    "id": "task-list",
+    "title": "Task list",
+    "desc": "Group application steps with short instructions and explicit statuses.",
+    "tip": "Group application steps with short instructions and explicit statuses. Example destinations only. Statuses are not stored.",
+    "group": "Content & navigation",
+    "variants": "Grouped steps with hints",
+    "states": "Complete, incomplete, hover",
+    "gap": "Example destinations only. Statuses are not stored.",
+    "kind": "Visual",
+    "ref": "task-list",
+    "design": [
+      "task-list"
+    ],
+    "develop": [],
+    "topics": [
+      "State",
+      "Grouping tasks"
+    ]
+  },
+  {
+    "id": "carousel",
+    "title": "Carousel",
+    "desc": "Move through the three steps at your own pace.",
+    "tip": "Move through the three steps at your own pace. No autoplay, swiping or drag gestures. Buttons remain available to keyboard users.",
+    "group": "Content & navigation",
+    "variants": "Manual three-slide guide",
+    "states": "Previous, next, wraparound",
+    "gap": "No autoplay, swiping or drag gestures. Buttons remain available to keyboard users.",
+    "kind": "Actions",
+    "ref": "carousel",
+    "design": [],
+    "develop": [
+      "carousel"
+    ],
+    "topics": []
+  },
+  {
+    "id": "data-table",
+    "title": "Data table",
+    "desc": "Sort two sample records by fee, select rows and preview an empty result.",
+    "tip": "Sort two sample records by fee, select rows and preview an empty result. Small local dataset only. No pinning, virtualisation, grouped headers, nested rows or server-side pagination.",
+    "group": "Content & navigation",
+    "variants": "Selectable rows • fee sorting",
+    "states": "Ascending, descending, checked, empty",
+    "gap": "Small local dataset only. No pinning, virtualisation, grouped headers, nested rows or server-side pagination.",
+    "kind": "Actions",
+    "ref": "data-table",
+    "design": [],
+    "develop": [
+      "data-table"
+    ],
+    "topics": [
+      "Data & Columns",
+      "Expanding Columns",
+      "Tooltip on Column Headers",
+      "Sorting",
+      "Skeleton Loading",
+      "Empty Table",
+      "Row Selection",
+      "Grouped Header",
+      "Fixed/Sticky Header",
+      "Nested Rows",
+      "Pinned Columns",
+      "Table Footer"
+    ]
+  },
+  {
+    "id": "tabs",
+    "title": "Tabs",
+    "desc": "Switch between overview and files in each visual treatment.",
+    "tip": "Switch between overview and files in each visual treatment. Uses pressed buttons with normal Tab navigation, not a roving ARIA tablist with arrow-key shortcuts.",
+    "group": "Content & navigation",
+    "variants": "Line, pill, enclosed • count",
+    "states": "Selected, inactive, focus",
+    "gap": "Uses pressed buttons with normal Tab navigation, not a roving ARIA tablist with arrow-key shortcuts.",
+    "kind": "Actions",
+    "ref": "tabs",
+    "design": [
+      "tabs"
+    ],
+    "develop": [
+      "tabs"
+    ],
+    "topics": [
+      "Variant",
+      "Size",
+      "Leading Icons",
+      "Counter",
+      "Type",
+      "State",
+      "Leading icon"
+    ]
+  }
+]

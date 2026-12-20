@@ -1,0 +1,35 @@
+<div
+  ss-data="{ loading: true }"
+  layout="flex col"
+  space="g:[12px]"
+  visual="text-size:small"
+>
+  <div ss-show="loading" role="status">
+    <div layout="flex items:center wrap" space="g:small">
+      <span
+        aria-hidden="true"
+        space="w:[16px] h:[16px]"
+        visual="border-w:regular border:line border-t:brand rounded:round animate:spin"
+      ></span>
+      <span
+        aria-hidden="true"
+        space="w:[24px] h:[24px]"
+        visual="border-w:regular border:line border-t:brand rounded:round animate:spin"
+      ></span>
+      <span
+        aria-hidden="true"
+        space="w:[32px] h:[32px]"
+        visual="border-w:regular border:line border-t:brand rounded:round animate:spin"
+      ></span>
+      Loading…
+    </div>
+  </div>
+  <button
+    type="button"
+    ss-on:click="loading = !loading"
+    space="p-x:[12px] p-y:small"
+    visual="bg:white text:body border:edge hover:bg:paper font:medium rounded:control border-w:thin text-size:small cursor:pointer disabled:opacity:50"
+  >
+    Toggle loading
+  </button>
+</div>
