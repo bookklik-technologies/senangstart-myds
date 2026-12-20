@@ -33,6 +33,14 @@ for (const [lib, file] of [
 const entries = JSON.parse(fs.readFileSync("catalog.json"));
 const provenance=JSON.parse(fs.readFileSync('primary-examples.json'))
 const hints=JSON.parse(fs.readFileSync('interaction-hints.json'))
+const ms=JSON.parse(fs.readFileSync('i18n/ms.json'))
+fs.rmSync('docs/ms',{recursive:true,force:true})
+fs.mkdirSync('docs/ms',{recursive:true})
+// Malay pages mirror the English routes under /ms/.
+const page2=(file,title,pattern)=>{
+  fs.writeFileSync('docs/'+file,`---\ntitle: ${JSON.stringify(title.en)}\npattern: ${pattern}\n---\n`)
+  fs.writeFileSync('docs/ms/'+file,`---\ntitle: ${JSON.stringify(title.ms)}\npattern: ${pattern}\n---\n`)
+}
 
 const assetBase =
   "https://raw.githubusercontent.com/govtechmy/myds/c7cac053f20abcde66b871e431a937bff4234279/apps/docs/public/assets/content4/";
@@ -65,12 +73,14 @@ for (const item of entries) {
   item.html = fs.readFileSync(`examples/${item.id}.html`, "utf8").trim();
   item.formatted = await formatSnippet(item.html);
   if (item.match) item.formattedMatch = await formatSnippet(item.match);
-  fs.writeFileSync(
-    `docs/${item.id}.md`,
-    `---\ntitle: ${item.title}\npattern: ${item.id}\n---\n`,
+  page2(
+    `${item.id === "index" ? "overview" : item.id}.md`,
+    { en: item.title, ms: ms.entries[item.id]?.title || item.title },
+    item.id,
   );
   fs.writeFileSync(pub + "demo-" + item.id + ".html", page(item.html, "./"));
 }
+page2("index.md", { en: "SenangStart MYDS", ms: "SenangStart MYDS" }, "home");
 fs.writeFileSync("docs/.vitepress/theme/data.json", JSON.stringify(entries));
 // Treat the component indexes as contracts. An alias must be assigned exactly once.
 const upstream = JSON.parse(fs.readFileSync("upstream.json"));
@@ -101,9 +111,27 @@ for (const row of rows) {
   if (/<(script|style)\b|\s(class|style|on\w+)=/i.test(row.html))
     throw Error("Non-native example: " + row.id);
 }
+// Every catalog field shown in the guide needs a Malay translation.
+const msFields = ["title", "desc", "tip", "variants", "states", "gap", "scopeNote", "hint"];
+for (const item of entries) {
+  const tr = ms.entries[item.id];
+  if (!tr) throw Error("Missing Malay translation: " + item.id);
+  for (const key of msFields)
+    if (item[key] && key !== "hint" && !tr[key]) throw Error(`Missing Malay ${key}: ${item.id}`);
+  if (item.kind && !tr.hint) throw Error("Missing Malay hint: " + item.id);
+  if (!ms.groups[item.group]) throw Error("Missing Malay group: " + item.group);
+  if (item.kind && !ms.kinds[item.kind]) throw Error("Missing Malay kind: " + item.kind);
+  if (item.revisionAction && !ms.revisionActions[item.revisionAction])
+    throw Error("Missing Malay revision action: " + item.revisionAction);
+}
+for (const id of Object.keys(ms.entries))
+  if (id !== "coverage" && !entries.some((x) => x.id === id)) throw Error("Unknown Malay entry: " + id);
 console.log(
   `Verified ${rows.length} component pages against ${upstream.design.length} Design and ${upstream.develop.length} Develop entries`,
 );
+const toCSV = (rowsOut) =>
+  "\uFEFF" +
+  rowsOut.map((r) => r.map((v) => '"' + v.replaceAll('"', '""') + '"').join(",")).join("\r\n");
 const csv = [
   [
     "Component",
@@ -131,12 +159,22 @@ const csv = [
     upstream.commit,
     x.exampleURL,x.helperURL||"",x.develop.length?"Develop preview":"Design illustration",x.revisionAction,x.scopeNote,x.engine,x.hint,
   ]),
-]
-  .map((r) => r.map((v) => '"' + v.replaceAll('"', '""') + '"').join(","))
-  .join("\r\n");
-fs.writeFileSync(pub + "coverage.csv", "\uFEFF" + csv);
-fs.writeFileSync(
-  "docs/coverage.md",
-  "---\ntitle: Coverage matrix\npattern: coverage\n---\n",
-);
+];
+fs.writeFileSync(pub + "coverage.csv", toCSV(csv));
+const m = (x) => ms.entries[x.id];
+const csvMs = [
+  [
+    "Komponen", "Laluan", "Slug Design", "Slug Develop", "Pelaksanaan contoh", "Variasi contoh", "Keadaan contoh",
+    "Batasan / nota", "Topik terpilih daripada sumber asal", "Semakan sumber", "Sumber utama", "Pelaksanaan pratonton",
+    "Jenis sumber", "Tindakan semakan", "Skop dan perbezaan", "Pelaksanaan pratonton langsung", "Arahan pratonton langsung",
+  ],
+  ...rows.map((x) => [
+    m(x).title, x.id, x.design.join(" / "), x.develop.join(" / "), ms.kinds[x.kind], m(x).variants, m(x).states,
+    m(x).gap, x.topics.join("; "), upstream.commit, x.exampleURL, x.helperURL || "",
+    x.develop.length ? "Pratonton Develop" : "Ilustrasi Design", ms.revisionActions[x.revisionAction],
+    m(x).scopeNote, { Actions: "Actions", Native: "Terbina dalam pelayar", Presentation: "Paparan sahaja" }[x.engine], m(x).hint,
+  ]),
+];
+fs.writeFileSync(pub + "coverage-ms.csv", toCSV(csvMs));
+page2("coverage.md", { en: "Coverage matrix", ms: ms.entries.coverage.title }, "coverage");
 

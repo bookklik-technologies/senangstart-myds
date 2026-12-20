@@ -44,7 +44,6 @@ await p
   .click();
 await p.waitForTimeout(200);
 console.log(p.url(), await p.locator("h1").innerText());
-await p.getByRole('button',{name:'Usage example'}).click();
 await p.frameLocator("iframe").locator("button").first().click();
 console.log(
   await p

@@ -1,0 +1,528 @@
+{
+  "groups": {
+    "Patterns": "Corak",
+    "Foundations": "Asas",
+    "Actions": "Tindakan",
+    "Forms": "Borang",
+    "Feedback": "Maklum balas",
+    "Content & navigation": "Kandungan & navigasi",
+    "Overlays": "Tindanan",
+    "Service navigation": "Navigasi perkhidmatan"
+  },
+  "kinds": {
+    "Visual": "Visual",
+    "Native": "Terbina dalam pelayar",
+    "Actions": "Actions",
+    "Native + Actions": "Pelayar + Actions"
+  },
+  "revisionActions": {
+    "Revised": "Disemak semula",
+    "Retained": "Dikekalkan"
+  },
+  "entries": {
+    "index": {
+      "title": "Permohonan perkhidmatan",
+      "desc": "Langkah semakan akhir yang menggabungkan senarai ringkasan, tag status dan mesej pengesahan. Cuba hantar permohonan contoh ini.",
+      "tip": "Pengesahan hanya mengubah paparan dalam contoh ini. Hubungkan borang sebenar dengan perkhidmatan anda dan paparkan mesej berjaya hanya selepas pelayan mengesahkan penerimaan."
+    },
+    "coverage": {
+      "title": "Jadual liputan",
+      "desc": "Cari variasi, keadaan dan nama lain dalam sumber"
+    },
+    "colour": {
+      "title": "Token warna",
+      "desc": "Palet tema cerah memadankan warna asas MYDS dengan nama yang ringkas mengikut kegunaannya.",
+      "tip": "Gunakan brand untuk tindakan dan ink untuk teks biasa. Sertakan keterangan status supaya maklumat tidak disampaikan melalui warna sahaja."
+    },
+    "type": {
+      "title": "Tipografi",
+      "desc": "Fon Poppins untuk tajuk membezakannya daripada teks utama yang menggunakan fon Inter.",
+      "tip": "Pastikan aras tajuk mengikut susunan dokumen. Laraskan saiz paparan secara berasingan dengan text-size."
+    },
+    "button": {
+      "title": "Butang",
+      "desc": "Gunakan satu tindakan utama bagi setiap keputusan. Khaskan warna merah untuk tindakan seperti memadam data.",
+      "tip": "Butang ini menunjukkan rupa butang sahaja. Gunakan type=\"submit\" untuk menghantar borang atau tetapkan tindakan pada butang biasa.",
+      "variants": "Utama dan bahaya: berisi, bergaris luar atau tanpa latar; lalai: bergaris luar atau tanpa latar; S/M/L, ikon, pembilang",
+      "states": "Biasa, penuding di atas, fokus, dinyahdayakan",
+      "gap": "Hanya gabungan tertentu ditunjukkan, bukan semua gabungan saiz, variasi dan keadaan. Butang tidak menjalankan tindakan perkhidmatan sebenar.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Pantun contoh dipaparkan dalam pelayar sahaja. Tetapan pelayar atau iframe mungkin menyekat kotak amaran pelayar.",
+      "hint": "Tekan Jana Pantun untuk membaca pantun daripada dokumentasi."
+    },
+    "link": {
+      "title": "Pautan",
+      "desc": "Gunakan pautan untuk membawa pengguna ke halaman atau bahagian lain, bukan untuk mengubah keadaan dalam contoh ini.",
+      "tip": "Tetapkan destinasi yang jelas bagi setiap pautan. Pautan dalam contoh utama menuju ke bahagian lain pada halaman yang sama.",
+      "variants": "Pautan luaran utama bergaris bawah",
+      "states": "Lalai, penuding di atas, fokus papan kekunci",
+      "gap": "Tiada pengendalian laluan tersuai.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Pautan menuju ke bahagian tertentu dalam halaman contoh ini.",
+      "hint": "Pautan MYDS yang bergaris bawah menuju ke bahagian contoh dalam halaman ini."
+    },
+    "pill": {
+      "title": "Butang penapis",
+      "desc": "Pilihan penapis yang ringkas untuk mengehadkan senarai hasil.",
+      "tip": "Butang untuk membuang penapis mempunyai label yang jelas supaya pengguna memahami tujuannya tanpa bergantung pada simbol ×.",
+      "variants": "Penapis bersaiz sederhana yang boleh dibuang",
+      "states": "Digunakan, dibuang, dipulihkan",
+      "gap": "Contoh kecil, besar dan dinyahdayakan tidak disertakan.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Ini ialah contoh HTML yang dijalankan dalam pelayar. Kesepadanan rupa dan interaksinya dengan komponen asal belum disahkan.",
+      "hint": "New, Trending dan Popular ialah tiga label asal pada butang penapis."
+    },
+    "input": {
+      "title": "Medan teks",
+      "desc": "Medan berlabel dengan teks panduan yang sentiasa kelihatan.",
+      "tip": "Pastikan label sentiasa kelihatan. Jika medan digunakan lebih daripada sekali, berikan ID yang berbeza kepada setiap medan.",
+      "variants": "Label, petunjuk, ralat, tidak tersedia",
+      "states": "Kosong, fokus, diisi, tidak sah, dinyahdayakan",
+      "gap": "Tiada variasi dengan ikon, elemen tambahan atau penyunting teks. Ralat ditunjukkan sebagai contoh sahaja.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Ini ialah contoh HTML yang dijalankan dalam pelayar. Kesepadanan rupa dan interaksinya dengan komponen asal belum disahkan.",
+      "hint": "Taip dalam medan nama untuk melihat keadaan fokusnya."
+    },
+    "select": {
+      "title": "Senarai pilihan",
+      "desc": "Senarai pilihan terbina dalam pelayar untuk memilih satu item.",
+      "tip": "Pastikan label sentiasa kelihatan. Jika medan digunakan lebih daripada sekali, berikan ID yang berbeza kepada setiap medan.",
+      "variants": "Pilihan biasa, pilihan berkumpulan, dinyahdayakan",
+      "states": "Teks panduan, dipilih, dinyahdayakan",
+      "gap": "Menggunakan menu pelayar. Tiada kawalan tersuai untuk memilih berbilang item dengan bahagian atas atau bawah menu.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Label dipaparkan sekali. Ejaan Pineapple1 yang diterbitkan adalah disengajakan.",
+      "hint": "Pilih satu daripada lima jenis buah. Gunakan kekunci anak panah dan Enter, atau Escape untuk menutup senarai."
+    },
+    "textarea": {
+      "title": "Ruang teks",
+      "desc": "Ruang untuk jawapan yang lebih panjang dengan kiraan aksara yang dikemas kini semasa menaip.",
+      "tip": "Pastikan label sentiasa kelihatan. Jika medan digunakan lebih daripada sekali, berikan ID yang berbeza kepada setiap medan.",
+      "variants": "Berbilang baris dengan kiraan aksara semasa menaip",
+      "states": "Kosong, menaip, had 200 aksara, dinyahdayakan",
+      "gap": "Satu saiz sahaja. Lihat Kiraan aksara untuk mengetahui paparan apabila had dilebihi.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Ini ialah contoh HTML yang dijalankan dalam pelayar. Kesepadanan rupa dan interaksinya dengan komponen asal belum disahkan.",
+      "hint": "Klik medan atau gunakan kekunci Tab untuk meletakkan fokus padanya, kemudian cuba taip."
+    },
+    "date-field": {
+      "title": "Medan tarikh",
+      "desc": "Masukkan tarikh menggunakan kalendar terbina dalam pelayar.",
+      "tip": "Pastikan label sentiasa kelihatan. Jika medan digunakan lebih daripada sekali, berikan ID yang berbeza kepada setiap medan.",
+      "variants": "Tarikh tunggal dengan petunjuk",
+      "states": "Kosong, dimasukkan, dinyahdayakan",
+      "gap": "Menggunakan kawalan pelayar, bukan medan tersuai yang dipecahkan kepada segmen. Paparan tarikh tidak sah bergantung pada pelayar.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Kawalan tarikh dan butang kalendar berbeza mengikut pelayar serta tetapan bahasa dan wilayah.",
+      "hint": "Masukkan tarikh terus dalam medan tarikh pelayar. Susunan hari, bulan dan tahun bergantung pada tetapan bahasa dan wilayah anda."
+    },
+    "validation": {
+      "title": "Pengesahan",
+      "desc": "Paparkan mesej ralat yang jelas berserta cara membetulkannya.",
+      "tip": "Ini ialah contoh paparan ralat. Buang atribut aria-invalid dan mesej ralat apabila nilai yang dimasukkan sudah sah."
+    },
+    "radio": {
+      "title": "Kumpulan butang radio",
+      "desc": "Pilih satu kaedah penghantaran.",
+      "tip": "Kawalan terbina dalam pelayar boleh dipilih menggunakan papan kekunci. Elemen fieldset memberikan nama kumpulan yang boleh dibaca oleh teknologi bantuan.",
+      "variants": "Dua saiz dengan label",
+      "states": "Dipilih, tidak dipilih, dinyahdayakan",
+      "gap": "Tiada variasi dengan teks panduan atau API untuk mengawal nilai pilihan.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Butang radio terbina dalam pelayar menyokong pengelompokan pilihan dan penggunaan papan kekunci.",
+      "hint": "Pilih satu daripada lima pilihan pemberitahuan. Postal Mail dinyahdayakan."
+    },
+    "checkbox": {
+      "title": "Kotak semak",
+      "desc": "Pilih satu atau lebih saluran pemberitahuan.",
+      "tip": "Kawalan terbina dalam pelayar boleh dipilih menggunakan papan kekunci. Elemen fieldset memberikan nama kumpulan yang boleh dibaca oleh teknologi bantuan.",
+      "variants": "Dua saiz dengan label",
+      "states": "Ditanda, tidak ditanda, dinyahdayakan",
+      "gap": "Tiada pilihan bercampur atau keadaan separa ditanda.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Rupa kotak semak terbina dalam bergantung pada pelayar.",
+      "hint": "Kotak semak bermula dalam keadaan ditanda. Klik atau tekan Space untuk mengubahnya."
+    },
+    "tag": {
+      "title": "Tag status",
+      "desc": "Label padat dan tidak interaktif untuk status permohonan.",
+      "tip": "Gunakan kata kerja atau frasa pendek yang menjelaskan status tanpa bergantung pada warna.",
+      "variants": "Empat label berbentuk bujur mengikut status, titik neutral",
+      "states": "Status statik",
+      "gap": "Tidak semua gabungan saiz dan bentuk ditunjukkan.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Ini ialah contoh HTML yang dijalankan dalam pelayar. Kesepadanan rupa dan interaksinya dengan komponen asal belum disahkan.",
+      "hint": "Contoh paparan sahaja. Tiada interaksi diperlukan."
+    },
+    "callout": {
+      "title": "Kotak maklumat",
+      "desc": "Serlahkan maklumat yang mempengaruhi langkah seterusnya.",
+      "tip": "Letakkan panduan yang sentiasa dipaparkan mengikut susunan bacaan. Gunakan role=\"alert\" hanya untuk ralat baharu yang memerlukan perhatian segera.",
+      "variants": "Maklumat, berjaya, amaran, bahaya",
+      "states": "Mesej tetap",
+      "gap": "Tiada butang tutup atau butang pada kaki kotak.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Ini ialah contoh HTML yang dijalankan dalam pelayar. Kesepadanan rupa dan interaksinya dengan komponen asal belum disahkan.",
+      "hint": "Kotak maklumat dengan tajuk, keterangan dan tindakan utama."
+    },
+    "toast": {
+      "title": "Notis ringkas",
+      "desc": "Mesej pengesahan yang boleh ditutup selepas sesuatu tindakan dalam contoh ini.",
+      "tip": "Mesej kekal kelihatan sehingga ditutup. Demo ini tidak menyimpan sebarang data.",
+      "variants": "Satu notis yang boleh ditutup",
+      "states": "Tersembunyi, kelihatan, ditutup",
+      "gap": "Dipaparkan dalam aliran halaman. Tiada baris gilir, penutupan automatik, penunjuk kemajuan atau gaya untuk tahap amaran lain.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Ini ialah contoh HTML yang dijalankan dalam pelayar. Kesepadanan rupa dan interaksinya dengan komponen asal belum disahkan.",
+      "hint": "Pilih Message variant untuk memaparkan pemberitahuan, kemudian tutupnya."
+    },
+    "accordion": {
+      "title": "Akordion",
+      "desc": "Benarkan pengguna membuka jawapan yang diperlukan sahaja.",
+      "tip": "Elemen details dan summary terbina dalam pelayar menyokong penggunaan papan kekunci tanpa skrip tambahan.",
+      "variants": "Beberapa bahagian boleh dibuka serentak",
+      "states": "Tertutup, terbuka, penuding di atas",
+      "gap": "Tiada had satu bahagian terbuka pada satu-satu masa atau item yang dinyahdayakan.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Ini ialah contoh HTML yang dijalankan dalam pelayar. Kesepadanan rupa dan interaksinya dengan komponen asal belum disahkan.",
+      "hint": "Tiga soalan dipaparkan dengan satu panel terbuka pada satu-satu masa. Gunakan kekunci anak panah, Home atau End untuk bergerak antara tajuk."
+    },
+    "breadcrumb": {
+      "title": "Jejak navigasi",
+      "desc": "Tunjukkan kedudukan halaman semasa dalam sesuatu perkhidmatan.",
+      "tip": "Gantikan pautan ke bahagian contoh dengan laluan sebenar. Tandakan halaman semasa dengan aria-current.",
+      "variants": "Tiga aras dengan halaman semasa",
+      "states": "Semasa, penuding di atas",
+      "gap": "Tiada elipsis atau pemendekan automatik. Pautan contoh sahaja.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Ini ialah contoh HTML yang dijalankan dalam pelayar. Kesepadanan rupa dan interaksinya dengan komponen asal belum disahkan.",
+      "hint": "Home dan Collection membawa ke Your Page. Pautan ini berfungsi dalam contoh sahaja."
+    },
+    "pagination": {
+      "title": "Penomboran halaman",
+      "desc": "Layari tiga halaman contoh dengan penunjuk halaman aktif.",
+      "tip": "Nombor halaman berubah dalam pelayar menggunakan Actions. Bagi hasil yang diproses pada pelayan, gunakan pautan ke halaman sebenar.",
+      "variants": "Sebelumnya, seterusnya, pembilang halaman",
+      "states": "Halaman pertama, pertengahan, terakhir; butang dinyahdayakan di hujung julat",
+      "gap": "Tiada pautan bernombor, elipsis atau permintaan kepada pelayan.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Ini ialah contoh HTML yang dijalankan dalam pelayar. Kesepadanan rupa dan interaksinya dengan komponen asal belum disahkan.",
+      "hint": "Beralih antara halaman. Previous dinyahdayakan pada halaman pertama dan Next pada halaman terakhir."
+    },
+    "summary-list": {
+      "title": "Senarai ringkasan",
+      "desc": "Semak butiran utama sebelum pengesahan.",
+      "tip": "Gunakan senarai keterangan untuk memaparkan pasangan label dan nilai. Susunannya menyesuaikan diri pada skrin sempit.",
+      "variants": "Tiga baris label dan nilai",
+      "states": "Biasa, susunan pada skrin sempit",
+      "gap": "Tiada pautan sunting atau slot butiran tambahan.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Permohonan ini dan tindakannya hanya ilustrasi; tiada dokumen sebenar diminta.",
+      "hint": "Semak tujuh butiran Government Subsidy Application. Tindakannya hanya ilustrasi."
+    },
+    "table": {
+      "title": "Jadual",
+      "desc": "Bandingkan rekod mengikut tarikh dan status permohonan.",
+      "tip": "Kekalkan tajuk lajur dan kapsyen. Letakkan jadual dalam bekas yang boleh ditatal supaya boleh dilihat pada skrin sempit.",
+      "variants": "Kapsyen, tajuk lajur, lajur status",
+      "states": "Mengandungi data, tatal mendatar",
+      "gap": "Lihat Jadual data untuk fungsi isihan dan paparan tanpa data. Tiada paparan sementara semasa memuatkan, sel bergabung atau jumlah.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Ini ialah contoh HTML yang dijalankan dalam pelayar. Kesepadanan rupa dan interaksinya dengan komponen asal belum disahkan.",
+      "hint": "Tatal secara mendatar pada skrin sempit. Untuk isihan, lihat Jadual data."
+    },
+    "dialog": {
+      "title": "Dialog",
+      "desc": "Paparkan butiran tanpa meninggalkan tugasan semasa.",
+      "tip": "Paparkan butiran tanpa meninggalkan tugasan semasa. Menggunakan dialog modal dan pengurusan fokus pelayar. Tiada pilihan penjajaran lain atau latar tersuai. Pengesahan hanya mengubah contoh ini.",
+      "variants": "Maklumat • bersempadan",
+      "states": "Buka, Escape, tutup",
+      "gap": "Menggunakan dialog modal dan pengurusan fokus pelayar. Tiada pilihan penjajaran lain atau latar tersuai. Pengesahan hanya mengubah contoh ini.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Replika menggunakan dialog terbina dalam pelayar, bukan portal React.",
+      "hint": "Buka dialog, kemudian cuba Secondary Action, Primary Action, Close atau Escape."
+    },
+    "alert-dialog": {
+      "title": "Dialog amaran",
+      "desc": "Minta pengesahan sebelum memadam hasil kerja.",
+      "tip": "Minta pengesahan sebelum memadam hasil kerja. Menggunakan dialog modal dan pengurusan fokus pelayar. Tiada pilihan penjajaran lain atau latar tersuai. Pengesahan hanya mengubah contoh ini.",
+      "variants": "Tindakan memadam • pilihan batal didahulukan",
+      "states": "Buka, Escape, batal, sahkan",
+      "gap": "Menggunakan dialog modal dan pengurusan fokus pelayar. Tiada pilihan penjajaran lain atau latar tersuai. Pengesahan hanya mengubah contoh ini.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Replika menggunakan dialog terbina dalam pelayar, bukan portal React.",
+      "hint": "Buka amaran kejayaan. Cuba mana-mana tindakan, kawalan tutup atau Escape."
+    },
+    "dropdown": {
+      "title": "Menu lungsur",
+      "desc": "Sediakan senarai ringkas tindakan untuk dokumen.",
+      "tip": "Sediakan senarai ringkas tindakan untuk dokumen. Senarai yang boleh dibuka dan ditutup, bukan menu ARIA lengkap. Tiada navigasi dengan kekunci anak panah atau penentuan kedudukan automatik.",
+      "variants": "Senarai tindakan • item dinyahdayakan",
+      "states": "Buka, pilih, tutup, tidak tersedia",
+      "gap": "Senarai yang boleh dibuka dan ditutup, bukan menu ARIA lengkap. Tiada navigasi dengan kekunci anak panah atau penentuan kedudukan automatik.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Ini ialah contoh HTML yang dijalankan dalam pelayar. Kesepadanan rupa dan interaksinya dengan komponen asal belum disahkan.",
+      "hint": "Pilih item dengan tetikus atau kekunci anak panah. Escape dan klik di luar menutup menu."
+    },
+    "tooltip": {
+      "title": "Petua alat",
+      "desc": "Paparkan bantuan ringkas apabila penuding berada di atas pencetus atau pencetus menerima fokus.",
+      "tip": "Paparkan bantuan ringkas apabila penuding berada di atas pencetus atau pencetus menerima fokus. Kedudukan tetap tanpa pelarasan apabila bertindih dengan elemen lain. Letakkan arahan penting terus dalam teks halaman.",
+      "variants": "Di bawah • dijajarkan ke kiri",
+      "states": "Penuding di atas, fokus, hilang fokus, penuding dialihkan, Escape",
+      "gap": "Kedudukan tetap tanpa pelarasan apabila bertindih dengan elemen lain. Letakkan arahan penting terus dalam teks halaman.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Ikon soalan dan kedudukannya disesuaikan dengan pratonton terbenam; kedudukan tidak dilaraskan secara automatik mengikut sempadan ruang paparan.",
+      "hint": "Letakkan penuding di atas tanda soal atau gunakan kekunci Tab untuk memberikan fokus padanya. Tekan Escape untuk menutup petua alat."
+    },
+    "label": {
+      "title": "Label",
+      "desc": "Kaitkan label yang kelihatan dengan medannya.",
+      "tip": "Kaitkan label yang kelihatan dengan medannya. Gunakan ID yang unik. Contoh ini tidak menyediakan penggabungan kandungan melalui slot.",
+      "variants": "Kecil: wajib diisi • sederhana: tidak wajib diisi",
+      "states": "Klik untuk fokus, wajib diisi, tidak wajib diisi",
+      "gap": "Gunakan ID yang unik. Contoh ini tidak menyediakan penggabungan kandungan melalui slot.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Ini ialah contoh HTML yang dijalankan dalam pelayar. Kesepadanan rupa dan interaksinya dengan komponen asal belum disahkan.",
+      "hint": "Pilih label untuk mengubah kotak semak pemberitahuan dan suis 2FA."
+    },
+    "password-input": {
+      "title": "Medan kata laluan",
+      "desc": "Tunjukkan atau sembunyikan kata laluan rekaan.",
+      "tip": "Tunjukkan atau sembunyikan kata laluan rekaan. Gunakan nilai contoh sahaja. Paparan baca sahaja ini tidak menerima atau menyimpan maklumat log masuk.",
+      "variants": "Kawalan tunjuk/sembunyi di hujung",
+      "states": "Tersembunyi, dipaparkan, dinyahdayakan",
+      "gap": "Gunakan nilai contoh sahaja. Paparan baca sahaja ini tidak menerima atau menyimpan maklumat log masuk.",
+      "scopeNote": "Merujuk ilustrasi dalam dokumentasi Design. Tiada pratonton yang sepadan dalam dokumentasi Develop. Ini ialah contoh HTML yang dijalankan dalam pelayar. Kesepadanan rupa dan interaksinya dengan komponen asal belum disahkan.",
+      "hint": "Gunakan teks rekaan sahaja. Uji Show password dan Hide password pada setiap medan. Tiada apa-apa dihantar."
+    },
+    "input-otp": {
+      "title": "Kod sekali guna",
+      "desc": "Paparkan enam petak kod pengesahan menggunakan digit rekaan.",
+      "tip": "Paparkan enam petak kod pengesahan menggunakan digit rekaan. Contoh paparan sahaja. Tiada fungsi memasukkan, menampal atau mengesahkan kod, mahupun mengalihkan fokus secara automatik.",
+      "variants": "Enam petak • tidak sah • dinyahdayakan",
+      "states": "Kosong, diisi, tidak sah, dinyahdayakan",
+      "gap": "Contoh paparan sahaja. Tiada fungsi memasukkan, menampal atau mengesahkan kod, mahupun mengalihkan fokus secara automatik.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Satu medan teks dalam pelayar mengawal empat petak kod. Tiada pengesahan identiti, penghantaran kod atau semakan kesahihan kod dilakukan.",
+      "hint": "Masukkan empat aksara rekaan untuk mencuba petak kod. Jangan gunakan kod pengesahan sebenar."
+    },
+    "character-count": {
+      "title": "Kiraan aksara",
+      "desc": "Taip nota ringkas. Pembilang berubah apabila baki tinggal 10 aksara dan sekali lagi apabila had dilebihi.",
+      "tip": "Taip nota ringkas. Pembilang berubah apabila baki tinggal 10 aksara dan sekali lagi apabila had dilebihi. Menggunakan panjang rentetan, bukan bilangan grafem. Butang contoh tidak menghantar sebarang data.",
+      "variants": "Had 40 aksara",
+      "states": "Biasa, amaran, melebihi had, disekat",
+      "gap": "Menggunakan panjang rentetan, bukan bilangan grafem. Butang contoh tidak menghantar sebarang data.",
+      "scopeNote": "Merujuk ilustrasi dalam dokumentasi Design. Tiada pratonton yang sepadan dalam dokumentasi Develop. Ini ialah contoh HTML yang dijalankan dalam pelayar. Kesepadanan rupa dan interaksinya dengan komponen asal belum disahkan.",
+      "hint": "Sunting mana-mana contoh. Pembilang memberi amaran pada 190 aksara dan memaparkan ralat melebihi 200."
+    },
+    "file-upload": {
+      "title": "Muat naik fail",
+      "desc": "Pilih fail PDF atau imej daripada peranti anda. Nama fail hanya dipaparkan dalam pelayar.",
+      "tip": "Pilih fail PDF atau imej daripada peranti anda. Nama fail hanya dipaparkan dalam pelayar. Tiada muat naik, ruang seret dan lepas, penunjuk kemajuan atau imej kecil. Penapis jenis fail tidak mengesahkan kandungan fail.",
+      "variants": "Satu fail • PDF atau imej",
+      "states": "Kosong, dipilih, dinyahdayakan",
+      "gap": "Tiada muat naik, ruang seret dan lepas, penunjuk kemajuan atau imej kecil. Penapis jenis fail tidak mengesahkan kandungan fail.",
+      "scopeNote": "Merujuk ilustrasi dalam dokumentasi Design. Tiada pratonton yang sepadan dalam dokumentasi Develop. Senarai fail dan tindakan mengeluarkan fail hanya berlaku dalam pelayar. Tiada muat naik atau pemindahan fail berlaku.",
+      "hint": "Pilih fail JPG, PNG atau PDF daripada peranti anda dengan saiz sehingga 25 MB. Klik × untuk mengeluarkan fail yang dipilih. Paparan memuatkan dan ralat hanyalah contoh."
+    },
+    "search-bar": {
+      "title": "Bar carian",
+      "desc": "Cari dua perkhidmatan contoh. Cuba “permit” atau “tax”.",
+      "tip": "Cari dua perkhidmatan contoh. Cuba “permit” atau “tax”. Carian menapis teks dalam pelayar sahaja. Tiada kotak kombo dengan cadangan carian atau pertanyaan kepada pelayan.",
+      "variants": "Medan carian • tindakan kosongkan",
+      "states": "Kosong, sepadan, tiada hasil, kosongkan",
+      "gap": "Carian menapis teks dalam pelayar sahaja. Tiada kotak kombo dengan cadangan carian atau pertanyaan kepada pelayan.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Carian menggunakan nama dan nota contoh dalam pelayar. Tiada sambungan kepada perkhidmatan carian luar.",
+      "hint": "Cari direktori contoh mengikut nama. Cuba “Yeoh” atau “Nicol”, kemudian kosongkan carian."
+    },
+    "date-picker": {
+      "title": "Pemilih tarikh",
+      "desc": "Pilih satu hari dalam tahun tempahan 2027.",
+      "tip": "Pilih satu hari dalam tahun tempahan 2027. Menggunakan kalendar pelayar. Tetapan bahasa dan wilayah serta navigasi bulan dan tahun bergantung pada pelayar. Tidak menggunakan grid kalendar MYDS.",
+      "variants": "Tarikh tunggal bersempadan",
+      "states": "Kosong, dipilih, dikosongkan, dinyahdayakan",
+      "gap": "Menggunakan kalendar pelayar. Tetapan bahasa dan wilayah serta navigasi bulan dan tahun bergantung pada pelayar. Tidak menggunakan grid kalendar MYDS.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Kalendar dalam pelayar dengan pemilih bulan dan tahun terbina dalam. Menggunakan dialog modal pada semua lebar skrin, bukan panel timbul pada desktop.",
+      "hint": "Pilih tarikh atau tukar bulan dan tahun. Tutup kalendar atau tekan Escape untuk kembali."
+    },
+    "daterange-picker": {
+      "title": "Pemilih julat tarikh",
+      "desc": "Bandingkan tarikh mula dan tamat sebelum meneruskan.",
+      "tip": "Bandingkan tarikh mula dan tamat sebelum meneruskan. Menggunakan dua medan tarikh pelayar, bukan satu kalendar julat bersama. Tiada pemilih tersuai untuk tetapan bahasa dan wilayah.",
+      "variants": "Dua medan tarikh pelayar",
+      "states": "Tidak lengkap, terbalik, sah",
+      "gap": "Menggunakan dua medan tarikh pelayar, bukan satu kalendar julat bersama. Tiada pemilih tersuai untuk tetapan bahasa dan wilayah.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Dua kawalan tarikh dengan had dalam pelayar dan kalendar modal. Kawalan disusun semula pada skrin sempit.",
+      "hint": "Pilih tarikh From dan To. Tarikh di luar julat yang sah dinyahdayakan."
+    },
+    "toggle": {
+      "title": "Suis / Togol",
+      "desc": "Dayakan pilihan pemberitahuan.",
+      "tip": "Dayakan pilihan pemberitahuan. Switch dalam dokumentasi Design dan Toggle dalam dokumentasi Develop merujuk kawalan hidup/mati yang sama. Design turut menyenaraikan toggle tanpa halaman bahasa Inggeris yang berasingan.",
+      "variants": "Sederhana • besar • dinyahdayakan",
+      "states": "Hidup, mati, dinyahdayakan, papan kekunci",
+      "gap": "Switch dalam dokumentasi Design dan Toggle dalam dokumentasi Develop merujuk kawalan hidup/mati yang sama. Design turut menyenaraikan toggle tanpa halaman bahasa Inggeris yang berasingan.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Ini ialah contoh HTML yang dijalankan dalam pelayar. Kesepadanan rupa dan interaksinya dengan komponen asal belum disahkan.",
+      "hint": "Klik suis atau fokus padanya dan tekan Space."
+    },
+    "masthead": {
+      "title": "Kepala laman",
+      "desc": "Terangkan cara pelawat mengenal pasti laman web kerajaan.",
+      "tip": "Terangkan cara pelawat mengenal pasti laman web kerajaan. Demonstrasi sahaja. Tiada lambang kerajaan atau dakwaan status rasmi.",
+      "variants": "Bahagian ringkas yang boleh dibuka",
+      "states": "Tertutup, terbuka",
+      "gap": "Demonstrasi sahaja. Tiada lambang kerajaan atau dakwaan status rasmi.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Hanya bahagian yang boleh dibuka dalam contoh ini yang interaktif. Sesetengah ikon menyerupai bentuk asal secara anggaran.",
+      "hint": "Buka bahagian penerangan untuk membaca panduan pengesahan. Ini bukan perkhidmatan kerajaan."
+    },
+    "navbar": {
+      "title": "Bar navigasi",
+      "desc": "Navigasi MYDS dengan pautan menu, carian, kawalan tema dan bahasa.",
+      "tip": "Dalam replika ini, Menu Dropdown membuka empat pautan contoh. Pratonton beralih kepada susun atur desktop pada lebar 768px supaya muat dalam ruang panduan.",
+      "variants": "Jenama • menu • pautan",
+      "states": "Terbuka, tertutup, semasa",
+      "gap": "Replika menggunakan pautan dalam contoh ini, carian menu dan peralihan kepada susun atur desktop pada lebar yang lebih kecil agar sesuai dengan pratonton terbenam.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Pratonton dokumentasi beralih kepada susun atur desktop pada lebar yang lebih kecil berbanding komponen React. Carian dan pilihan bahasa berfungsi dalam contoh ini sahaja.",
+      "hint": "Buka Menu Dropdown, cari menu, togol tema atau pilih EN/BM. Pada lebar yang lebih sempit, gunakan butang menu."
+    },
+    "footer-logo": {
+      "title": "Logo kaki laman",
+      "desc": "Paparkan logo perkhidmatan bersama nama penuhnya.",
+      "tip": "Paparkan logo perkhidmatan bersama nama penuhnya. Menggunakan logo teks rekaan, bukan jata rasmi atau reka bentuk milik agensi.",
+      "variants": "Monogram • tanda kata",
+      "states": "Biasa",
+      "gap": "Menggunakan logo teks rekaan, bukan jata rasmi atau reka bentuk milik agensi.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Logo asal rakan kongsi disertakan supaya boleh dipaparkan di luar talian. Pautan media sosial berfungsi dalam contoh sahaja.",
+      "hint": "Tatal untuk melihat ketujuh-tujuh logo rakan kongsi, pautan media sosial dan tarikh kemas kini."
+    },
+    "footer": {
+      "title": "Kaki laman",
+      "desc": "Kumpulkan pautan bantuan, maklumat untuk dihubungi dan dasar di bahagian bawah laman perkhidmatan.",
+      "tip": "Kumpulkan pautan bantuan, maklumat untuk dihubungi dan dasar di bahagian bawah laman perkhidmatan. Pautan hanyalah contoh. Tiada penjenamaan rasmi atau akaun media sosial sebenar.",
+      "variants": "Identiti • pautan • maklumat laman",
+      "states": "Biasa, penuding di atas pautan",
+      "gap": "Pautan hanyalah contoh. Tiada penjenamaan rasmi atau akaun media sosial sebenar.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Pautan media sosial berfungsi dalam contoh sahaja dan sesetengah ikon menyerupai bentuk asal secara anggaran. Kaki laman boleh ditatal dalam ruang setinggi 250px.",
+      "hint": "Tatal kaki laman untuk meneliti alamat kementerian, pautan sosial, empat kumpulan pautan dan maklumat perundangan."
+    },
+    "backlink": {
+      "title": "Pautan kembali",
+      "desc": "Bawa pengguna kembali ke langkah sebelumnya dengan label pautan yang jelas.",
+      "tip": "Bawa pengguna kembali ke langkah sebelumnya dengan label pautan yang jelas. Gantikan pautan ke bahagian contoh dengan URL halaman sebelumnya. Pautan ini tidak menggunakan sejarah pelayar.",
+      "variants": "Anak panah + label",
+      "states": "Biasa, penuding di atas, fokus",
+      "gap": "Gantikan pautan ke bahagian contoh dengan URL halaman sebelumnya. Pautan ini tidak menggunakan sejarah pelayar.",
+      "scopeNote": "Merujuk ilustrasi dalam dokumentasi Design. Tiada pratonton yang sepadan dalam dokumentasi Develop. Ini ialah contoh HTML yang dijalankan dalam pelayar. Kesepadanan rupa dan interaksinya dengan komponen asal belum disahkan.",
+      "hint": "Pilih pautan untuk melihat pratonton halaman yang dituju tanpa meninggalkan contoh ini."
+    },
+    "skiplink": {
+      "title": "Pautan langkau",
+      "desc": "Tekan Tab dalam pratonton untuk memaparkan pautan pintasan, kemudian Enter untuk mengalihkan fokus ke tajuk.",
+      "tip": "Tekan Tab dalam pratonton untuk memaparkan pautan pintasan, kemudian Enter untuk mengalihkan fokus ke tajuk. Jadikan pautan ini elemen pertama yang menerima fokus apabila kekunci Tab ditekan. Contoh ringkas ini melangkau satu pautan.",
+      "variants": "Pintasan papan kekunci",
+      "states": "Tersembunyi, difokus, destinasi",
+      "gap": "Jadikan pautan ini elemen pertama yang menerima fokus apabila kekunci Tab ditekan. Contoh ringkas ini melangkau satu pautan.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Ini ialah contoh HTML yang dijalankan dalam pelayar. Kesepadanan rupa dan interaksinya dengan komponen asal belum disahkan.",
+      "hint": "Tekan Tab untuk memaparkan Skip to main content, kemudian tekan Enter untuk melangkau navigasi."
+    },
+    "theme-switch": {
+      "title": "Suis tema",
+      "desc": "Tukar antara tema cerah dan gelap pada panel pratonton sahaja.",
+      "tip": "Tukar antara tema cerah dan gelap pada panel pratonton sahaja. Berfungsi dalam pratonton sahaja. Tidak mengikut tetapan sistem, menyimpan pilihan atau menukar mod gelap seluruh laman.",
+      "variants": "Suis dengan panel contoh",
+      "states": "Cerah, gelap",
+      "gap": "Berfungsi dalam pratonton sahaja. Tidak mengikut tetapan sistem, menyimpan pilihan atau menukar mod gelap seluruh laman.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Hanya mengubah paparan pratonton. Pilihan tema tidak disimpan.",
+      "hint": "Tukar panel contoh antara tema cerah dan gelap. Tindakan ini tidak mengubah tema seluruh laman dokumentasi."
+    },
+    "announcebar": {
+      "title": "Bar pengumuman",
+      "desc": "Letakkan kemas kini perkhidmatan yang ringkas berhampiran bahagian atas halaman.",
+      "tip": "Letakkan kemas kini perkhidmatan yang ringkas berhampiran bahagian atas halaman. Setiap pengumuman contoh dipaparkan berasingan, bukan secara bergilir.",
+      "variants": "Utama, neutral, berjaya, amaran, bahaya",
+      "states": "Notis statik",
+      "gap": "Setiap pengumuman contoh dipaparkan berasingan, bukan secara bergilir.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Ini ialah contoh HTML yang dijalankan dalam pelayar. Kesepadanan rupa dan interaksinya dengan komponen asal belum disahkan.",
+      "hint": "Pengumuman Alpha mengandungi pautan maklum balas yang berfungsi dalam contoh ini."
+    },
+    "phase-banner": {
+      "title": "Sepanduk fasa",
+      "desc": "Nyatakan peringkat pembangunan perkhidmatan dan sediakan saluran maklum balas.",
+      "tip": "Nyatakan peringkat pembangunan perkhidmatan dan sediakan saluran maklum balas. Gantikan pautan maklum balas. Kedudukan yang kekal semasa halaman ditatal tidak ditunjukkan.",
+      "variants": "Alfa, beta, penyelenggaraan",
+      "states": "Susunan menyesuaikan diri dengan lebar skrin",
+      "gap": "Gantikan pautan maklum balas. Kedudukan yang kekal semasa halaman ditatal tidak ditunjukkan.",
+      "scopeNote": "Merujuk ilustrasi dalam dokumentasi Design. Tiada pratonton yang sepadan dalam dokumentasi Develop. Ini ialah contoh HTML yang dijalankan dalam pelayar. Kesepadanan rupa dan interaksinya dengan komponen asal belum disahkan.",
+      "hint": "Pilih pautan untuk melihat pratonton halaman yang dituju tanpa meninggalkan contoh ini."
+    },
+    "panel": {
+      "title": "Panel",
+      "desc": "Ringkaskan hasil sesuatu transaksi.",
+      "tip": "Ringkaskan hasil sesuatu transaksi. Contoh transaksi statik. Tiada kemas kini status secara langsung.",
+      "variants": "Maklumat, berjaya, amaran, bahaya",
+      "states": "Empat mesej hasil",
+      "gap": "Contoh transaksi statik. Tiada kemas kini status secara langsung.",
+      "scopeNote": "Merujuk ilustrasi dalam dokumentasi Design. Tiada pratonton yang sepadan dalam dokumentasi Develop. Ini ialah contoh HTML yang dijalankan dalam pelayar. Kesepadanan rupa dan interaksinya dengan komponen asal belum disahkan.",
+      "hint": "Contoh paparan sahaja. Tiada interaksi diperlukan."
+    },
+    "cookies-banner": {
+      "title": "Sepanduk kuki",
+      "desc": "Benarkan pengguna memilih sama ada mahu membenarkan kuki analitik. Contoh ini tidak mengaktifkan kuki.",
+      "tip": "Benarkan pengguna memilih sama ada mahu membenarkan kuki analitik. Contoh ini tidak mengaktifkan kuki. Tiada kuki ditetapkan atau persetujuan disimpan. Hubungkan dengan sistem pengurusan persetujuan sebelum digunakan dalam perkhidmatan sebenar.",
+      "variants": "Terima, tolak, tetapan",
+      "states": "Awal, tetapan, keputusan, set semula",
+      "gap": "Tiada kuki ditetapkan atau persetujuan disimpan. Hubungkan dengan sistem pengurusan persetujuan sebelum digunakan dalam perkhidmatan sebenar.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Tiga kawalan tetapan berfungsi dalam contoh ini sahaja dan ditetapkan semula apabila ditutup. Persetujuan tidak disimpan.",
+      "hint": "Buka Cookie Settings, pilih Customise dan semak tiga kategori kuki. Tiada apa-apa disimpan."
+    },
+    "spinner": {
+      "title": "Penunjuk proses",
+      "desc": "Tunjukkan bahawa proses masih berjalan.",
+      "tip": "Tunjukkan bahawa proses masih berjalan. Tiada permintaan sebenar dibuat. Hentikan penunjuk apabila proses selesai.",
+      "variants": "Kecil, sederhana, besar",
+      "states": "Memuatkan, tersembunyi",
+      "gap": "Tiada permintaan sebenar dibuat. Hentikan penunjuk apabila proses selesai.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Ini ialah contoh HTML yang dijalankan dalam pelayar. Kesepadanan rupa dan interaksinya dengan komponen asal belum disahkan.",
+      "hint": "Penunjuk berputar secara berterusan."
+    },
+    "details": {
+      "title": "Butiran",
+      "desc": "Letakkan panduan tambahan dalam bahagian yang boleh dibuka apabila diperlukan.",
+      "tip": "Letakkan panduan tambahan dalam bahagian yang boleh dibuka apabila diperlukan. Satu bahagian yang boleh dibuka secara berasingan, bukan sekumpulan bahagian seperti akordion.",
+      "variants": "Satu bahagian yang boleh dibuka",
+      "states": "Tertutup, terbuka",
+      "gap": "Satu bahagian yang boleh dibuka secara berasingan, bukan sekumpulan bahagian seperti akordion.",
+      "scopeNote": "Merujuk ilustrasi dalam dokumentasi Design. Tiada pratonton yang sepadan dalam dokumentasi Develop. Ini ialah contoh HTML yang dijalankan dalam pelayar. Kesepadanan rupa dan interaksinya dengan komponen asal belum disahkan.",
+      "hint": "Tekan Enter atau Space pada ringkasan untuk membuka atau menutup butiran."
+    },
+    "inset-text": {
+      "title": "Teks inset",
+      "desc": "Bezakan arahan penting dan petikan yang menyatakan sumbernya daripada teks utama.",
+      "tip": "Bezakan arahan penting dan petikan yang menyatakan sumbernya daripada teks utama. Teks statik; petikan hanya ilustrasi.",
+      "variants": "Arahan, petikan blok",
+      "states": "Biasa",
+      "gap": "Teks statik; petikan hanya ilustrasi.",
+      "scopeNote": "Merujuk ilustrasi dalam dokumentasi Design. Tiada pratonton yang sepadan dalam dokumentasi Develop. Ini ialah contoh HTML yang dijalankan dalam pelayar. Kesepadanan rupa dan interaksinya dengan komponen asal belum disahkan.",
+      "hint": "Contoh paparan sahaja. Tiada interaksi diperlukan."
+    },
+    "task-list": {
+      "title": "Senarai tugasan",
+      "desc": "Kumpulkan langkah permohonan dengan arahan ringkas dan status yang jelas.",
+      "tip": "Kumpulkan langkah permohonan dengan arahan ringkas dan status yang jelas. Pautan menuju ke halaman contoh sahaja. Status tidak disimpan.",
+      "variants": "Langkah berkumpulan dengan petunjuk",
+      "states": "Selesai, belum selesai, penuding di atas",
+      "gap": "Pautan menuju ke halaman contoh sahaja. Status tidak disimpan.",
+      "scopeNote": "Merujuk ilustrasi dalam dokumentasi Design. Tiada pratonton yang sepadan dalam dokumentasi Develop. Ini ialah contoh HTML yang dijalankan dalam pelayar. Kesepadanan rupa dan interaksinya dengan komponen asal belum disahkan.",
+      "hint": "Pilih pautan untuk melihat pratonton halaman yang dituju tanpa meninggalkan contoh ini."
+    },
+    "carousel": {
+      "title": "Karusel",
+      "desc": "Lihat tiga langkah mengikut keselesaan anda.",
+      "tip": "Lihat tiga langkah mengikut keselesaan anda. Tiada peralihan automatik, leretan atau gerakan menyeret. Butang boleh digunakan dengan papan kekunci.",
+      "variants": "Panduan tiga slaid manual",
+      "states": "Sebelumnya, seterusnya, kembali ke awal",
+      "gap": "Tiada peralihan automatik, leretan atau gerakan menyeret. Butang boleh digunakan dengan papan kekunci.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Imej disertakan dalam fail panduan yang dibina. HTML penuh memuatkan imej secara dalam talian daripada sumber pada versi yang ditetapkan.",
+      "hint": "Layari lima kad ciri MyGOV dan buka kad untuk melihat imej dan keterangan penuh."
+    },
+    "data-table": {
+      "title": "Jadual data",
+      "desc": "Isih dua rekod contoh mengikut yuran, pilih baris dan lihat paparan tanpa hasil.",
+      "tip": "Isih dua rekod contoh mengikut yuran, pilih baris dan lihat paparan tanpa hasil. Menggunakan set data kecil dalam pelayar sahaja. Tiada lajur dikunci, pemuatan baris mengikut ruang paparan, tajuk lajur berkumpulan, baris bersarang atau penomboran halaman pada pelayan.",
+      "variants": "Baris boleh dipilih • isihan yuran",
+      "states": "Menaik, menurun, ditanda, kosong",
+      "gap": "Menggunakan set data kecil dalam pelayar sahaja. Tiada lajur dikunci, pemuatan baris mengikut ruang paparan, tajuk lajur berkumpulan, baris bersarang atau penomboran halaman pada pelayan.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Data hanya digunakan dalam pelayar. Edit tidak mengubah rekod sebenar.",
+      "hint": "Teliti lima rekod pekerja, isih mengikut Position dan tatal ke sisi pada skrin yang lebih kecil."
+    },
+    "tabs": {
+      "title": "Tab",
+      "desc": "Tukar antara gambaran keseluruhan dan fail dalam setiap gaya visual.",
+      "tip": "Tukar antara gambaran keseluruhan dan fail dalam setiap gaya visual. Menggunakan butang dengan keadaan ditekan dan navigasi kekunci Tab biasa. Tidak menggunakan senarai tab ARIA yang mengalihkan fokus dengan kekunci anak panah.",
+      "variants": "Garis, bujur, berbingkai • pembilang",
+      "states": "Dipilih, tidak aktif, fokus",
+      "gap": "Menggunakan butang dengan keadaan ditekan dan navigasi kekunci Tab biasa. Tidak menggunakan senarai tab ARIA yang mengalihkan fokus dengan kekunci anak panah.",
+      "scopeNote": "Merujuk pratonton pertama dalam dokumentasi Develop sahaja, bukan semua variasi pada halaman tersebut. Ini ialah contoh HTML yang dijalankan dalam pelayar. Kesepadanan rupa dan interaksinya dengan komponen asal belum disahkan.",
+      "hint": "Tukar antara empat genre dengan klik atau menggunakan kekunci anak panah, Home dan End."
+    }
+  }
+}

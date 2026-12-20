@@ -30,7 +30,7 @@
     "dev": "npm run prepare:docs && vitepress dev docs",
     "build": "npm run prepare:docs && vitepress build docs",
     "preview": "vitepress preview docs",
-    "test": "npm run prepare:docs && node tests/documentation.mjs && node tests/code-view.mjs"
+    "test": "npm run prepare:docs && node tests/documentation.mjs && node tests/code-view.mjs && node tests/i18n.mjs"
   },
   "dependencies": {
     "@bookklik/senangstart-actions": "0.1.7",

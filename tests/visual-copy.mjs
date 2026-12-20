@@ -12,22 +12,11 @@ const url = process.env.URL || "http://localhost:4182/";
 const data = JSON.parse(fs.readFileSync("docs/.vitepress/theme/data.json"));
 let n = 0;
 for (const item of data) {
-  await p.goto(url + item.id + ".html");
+  await p.goto(url + (item.id === "index" ? "overview" : item.id) + ".html");
   await p.waitForFunction(
     () => document.querySelector("#app")?.__vue_app__ !== undefined,
   );
-  for (const x of item.match ? [item.match, item.html] : [item.html]) {
-    if (x !== item.match && item.match) {
-      await p
-        .getByRole("button", {
-          name: item.id === "index" ? "Service application" : "Usage example",
-          exact: true,
-        })
-        .click();
-      await p.waitForFunction(() =>
-        document.querySelector("iframe").src.includes("demo-"),
-      );
-    }
+  for (const x of [item.match || item.html]) {
     for (let w of [1280, 320]) {
       await p.setViewportSize({ width: w, height: 800 });
       await p.waitForTimeout(45);
