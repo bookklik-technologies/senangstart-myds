@@ -5,7 +5,7 @@ const src = fs.readFileSync('docs/.vitepress/theme/i18n.js', 'utf8');
 const dict = src.slice(src.indexOf('export const ui'), src.indexOf('\n}\n'));
 const keys = new Set([...dict.matchAll(/^\s*'((?:[^'\\]|\\.)*)':/gm)].map(m => m[1]));
 const used = new Set();
-for (const file of ['Layout.vue', 'Home.vue']) {
+for (const file of ['Layout.vue', 'Home.vue', 'Templates.vue']) {
   const vue = fs.readFileSync('docs/.vitepress/theme/' + file, 'utf8');
   for (const [, key] of vue.matchAll(/\bt\('((?:[^'\\]|\\.)*)'/g)) used.add(key);
 }

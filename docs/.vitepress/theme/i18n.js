@@ -142,6 +142,35 @@ export const ui = {
     'SenangStart MYDS bukan produk rasmi Kerajaan Malaysia, hasil pemindahan kod React atau pelaksanaan MYDS yang lengkap. Data dan yuran dalam contoh adalah rekaan. Tiada data dihantar ke mana-mana. Setiap replika disertakan pautan ke sumber MYDS yang dirujuk supaya anda boleh menyemaknya sendiri.',
   'Source on GitHub': 'Sumber di GitHub',
   'Activate a button to try local feedback.': 'Tekan butang untuk melihat maklum balas dalam contoh ini.',
+  'Templates': 'Templat',
+  'Homepage templates': 'Templat laman utama',
+  '{n} single-file pages': '{n} halaman fail tunggal',
+  'Complete homepages assembled from the components in this guide. Each one is a single HTML file with no build step. Open a template to edit its code and watch the preview update.': 'Laman utama lengkap yang dibina daripada komponen dalam panduan ini. Setiap satu ialah fail HTML tunggal tanpa langkah binaan. Buka templat untuk menyunting kodnya dan melihat pratonton dikemas kini.',
+  '{title} thumbnail': 'Gambar kecil {title}',
+  '{n} components': '{n} komponen',
+  'Rebuild of a public site': 'Binaan semula laman awam',
+  'Open in the editor →': 'Buka dalam penyunting →',
+  'The Department of Open Source template is written in English; the ministry templates are in Bahasa Melayu.': 'Templat Department of Open Source ditulis dalam bahasa Inggeris, manakala templat kementerian ditulis dalam Bahasa Melayu.',
+  'This template rebuilds the layout of a public government site for study. It is not an official page: its news, dates and figures are placeholders, and every page shows a Template banner. Review the licence before you deploy it.': 'Templat ini membina semula susun atur laman kerajaan awam untuk tujuan pembelajaran. Ia bukan halaman rasmi. Berita, tarikh dan angkanya hanyalah contoh, dan setiap halaman memaparkan sepanduk Templat. Semak lesen sebelum anda menerbitkannya.',
+  'Code and live preview': 'Kod dan pratonton langsung',
+  'Single HTML file · {kb} KB': 'Fail HTML tunggal · {kb} KB',
+  'Single HTML file': 'Fail HTML tunggal',
+  'Download HTML ↓': 'Muat turun HTML ↓',
+  'Reset code': 'Set semula kod',
+  'Code reset': 'Kod telah diset semula',
+  'Copy failed. Download the file instead.': 'Gagal menyalin. Muat turun fail ini sebagai ganti.',
+  '{title} editor': 'Penyunting {title}',
+  'Loading the editor…': 'Memuatkan penyunting…',
+  'The editor could not load.': 'Penyunting tidak dapat dimuatkan.',
+  'Open the template on its own ↗': 'Buka templat secara berasingan ↗',
+  'Edit the code and the preview updates. Edits stay in this tab: copy the code to keep them. Download HTML saves the original file.': 'Sunting kod dan pratonton akan dikemas kini. Suntingan hanya kekal dalam tab ini, jadi salin kod untuk menyimpannya. Muat turun HTML menyimpan fail asal.',
+  'Components used': 'Komponen yang digunakan',
+  'How to use a template': 'Cara menggunakan templat',
+  'See them together in a whole homepage.': 'Lihat semuanya digabungkan dalam laman utama lengkap.',
+  'Three single-file templates combine the components into complete homepages. Edit the code and watch a live preview, then copy or download the page.': 'Tiga templat fail tunggal menggabungkan komponen menjadi laman utama lengkap. Sunting kod bersama pratonton langsung, kemudian salin atau muat turun halaman tersebut.',
+  'Open the template gallery →': 'Buka galeri templat →',
+  'Save the file as index.html and open it in a browser, or upload it to any static host. SenangStart CSS, Actions and Icons and the fonts load from jsDelivr at pinned versions.': 'Simpan fail sebagai index.html dan buka dalam pelayar, atau muat naik ke mana-mana hos statik. SenangStart CSS, Actions, Icons dan fon dimuatkan daripada jsDelivr menggunakan versi yang ditetapkan.',
+  'Replace the placeholder text, then point the links that use # at real pages. Until you do, those links show a toast instead of navigating. All page state lives in one ss-data attribute on the outer wrapper.': 'Gantikan teks contoh, kemudian halakan pautan yang menggunakan # ke halaman sebenar. Sebelum itu, pautan tersebut memaparkan toast dan tidak membuka halaman lain. Semua keadaan halaman disimpan dalam satu atribut ss-data pada pembalut luar.',
 }
 
 const fill = (s, vars) => vars ? s.replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? '') : s
@@ -156,6 +185,8 @@ export function useI18n() {
     if (field === 'group') return content.groups[x.group] ?? x.group
     if (field === 'kind') return content.kinds[x.kind] ?? x.kind
     if (field === 'revisionAction') return content.revisionActions[x.revisionAction] ?? x.revisionAction
+    // Templates carry their own Malay title and description.
+    if (x.ms?.[field]) return x.ms[field]
     return content.entries[x.id]?.[field] ?? x[field]
   }
   const prefix = computed(() => ms.value ? '/ms' : '')

@@ -1,0 +1,107 @@
+[
+  {
+    "id": "department-of-open-source",
+    "file": "department-of-open-source.html",
+    "lang": "en",
+    "rebuild": false,
+    "title": "Department of Open Source",
+    "desc": "A homepage for a fictional department under Kementerian Digital, built only from MYDS components: service search, project tabs, FAQ and a newsletter form.",
+    "ms": {
+      "title": "Jabatan Sumber Terbuka",
+      "desc": "Laman utama sebuah jabatan rekaan di bawah Kementerian Digital, dibina hanya dengan komponen MYDS: carian perkhidmatan, tab projek, Soalan Lazim dan borang langganan berita."
+    },
+    "components": [
+      "skiplink",
+      "masthead",
+      "phase-banner",
+      "navbar",
+      "dropdown",
+      "search-bar",
+      "dialog",
+      "tabs",
+      "tag",
+      "pill",
+      "button",
+      "link",
+      "summary-list",
+      "inset-text",
+      "table",
+      "accordion",
+      "input",
+      "validation",
+      "toast",
+      "cookies-banner",
+      "footer-logo",
+      "footer"
+    ]
+  },
+  {
+    "id": "kementerian-pendidikan",
+    "file": "kementerian-pendidikan.html",
+    "lang": "ms",
+    "rebuild": true,
+    "title": "Ministry of Education portal",
+    "desc": "A rebuild of the Portal Rasmi Kementerian Pendidikan homepage structure, with a hero carousel, announcements, quick links, tabbed services and an accessibility tools panel. Content is illustrative.",
+    "ms": {
+      "title": "Portal Kementerian Pendidikan",
+      "desc": "Binaan semula struktur laman utama Portal Rasmi Kementerian Pendidikan, dengan karusel utama, pengumuman, pautan pintas, perkhidmatan bertab dan panel alat kebolehcapaian. Kandungan adalah contoh sahaja.",
+      "short": "Portal KPM"
+    },
+    "short": "MOE portal",
+    "components": [
+      "skiplink",
+      "masthead",
+      "phase-banner",
+      "navbar",
+      "dropdown",
+      "search-bar",
+      "dialog",
+      "carousel",
+      "tabs",
+      "tag",
+      "button",
+      "link",
+      "callout",
+      "accordion",
+      "toggle",
+      "toast",
+      "cookies-banner",
+      "footer"
+    ]
+  },
+  {
+    "id": "kementerian-sains-teknologi-inovasi",
+    "file": "kementerian-sains-teknologi-inovasi.html",
+    "lang": "ms",
+    "rebuild": true,
+    "title": "Ministry of Science, Technology and Innovation portal",
+    "desc": "A rebuild of the Kementerian Sains, Teknologi Dan Inovasi homepage structure, with initiatives, an information hub by audience, announcements, a procurement table and an accessibility tools panel. Content is illustrative.",
+    "ms": {
+      "title": "Portal Kementerian Sains, Teknologi dan Inovasi",
+      "desc": "Binaan semula struktur laman utama Kementerian Sains, Teknologi Dan Inovasi, dengan inisiatif, hab maklumat mengikut kumpulan pengguna, pengumuman, jadual perolehan dan panel alat kebolehcapaian. Kandungan adalah contoh sahaja.",
+      "short": "Portal MOSTI"
+    },
+    "short": "MOSTI portal",
+    "components": [
+      "skiplink",
+      "masthead",
+      "phase-banner",
+      "navbar",
+      "dropdown",
+      "search-bar",
+      "dialog",
+      "tabs",
+      "tag",
+      "pill",
+      "button",
+      "link",
+      "callout",
+      "table",
+      "accordion",
+      "toggle",
+      "toast",
+      "cookies-banner",
+      "footer"
+    ]
+  }
+]

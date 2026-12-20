@@ -35,6 +35,8 @@ To host elsewhere, deploy `docs/.vitepress/dist/` to any HTTPS static host. To s
 | --- | --- |
 | `matches/<id>.html` | MYDS replica markup for each component |
 | `examples/<id>.html` | Recipe markup, shown only on pages without a replica (colour, type, validation) |
+| `templates/*.html` | Standalone homepage templates assembled from the MYDS components (see below) |
+| `templates.json` | Template metadata for the docs gallery: title, description, language, Malay text and the components each one uses |
 | `catalog.json` | Component metadata (title, group, variants, states, upstream slugs, topics) |
 | `primary-examples.json` | Provenance: the official MYDS example each replica is based on |
 | `interaction-hints.json` | Short instructions shown above each live preview |
@@ -44,7 +46,7 @@ To host elsewhere, deploy `docs/.vitepress/dist/` to any HTTPS static host. To s
 | `code-view.mjs`, `format-example.mjs` | Syntax tokenizer and Prettier formatting for the code panels |
 | `prepare.mjs` | Validates the catalog and generates routes, data, fonts, demos and the CSV |
 | `senangstart.config.mjs` | SenangStart CLI build config (outputs `docs/public/ui.css`) |
-| `docs/.vitepress/` | VitePress config (English and Malay locales) and the custom `Layout.vue` theme; `theme/i18n.js` holds the Malay interface strings |
+| `docs/.vitepress/` | VitePress config (English and Malay locales) and the custom `Layout.vue` theme; `theme/Templates.vue` renders the template gallery and editor pages; `theme/i18n.js` holds the Malay interface strings |
 | `media/` | Carousel images from the MYDS docs, plus the SenangStart and MYDS logos used in the site header |
 | `.github/workflows/deploy.yml` | Test, build and deploy to GitHub Pages |
 | `tests/` | Source and browser checks |
@@ -58,6 +60,22 @@ To host elsewhere, deploy `docs/.vitepress/dist/` to any HTTPS static host. To s
 - When you add or remove a component, update `catalog.json`, `primary-examples.json`, `matches/` and `examples/`, and adjust the expected counts in `prepare.mjs` and `Layout.vue`.
 - The guide is also published in Malay under `/ms/` (the **BM** / **EN** link in the header switches language). Add Malay text to `i18n/ms.json` for every new catalog field and to `ui` in `docs/.vitepress/theme/i18n.js` for every new interface string; `prepare.mjs` and `tests/i18n.mjs` fail when a translation is missing. Example markup inside the previews keeps the original MYDS documentation text.
 - Restart the dev server after changing examples or the theme, or run `npm run prepare:docs`.
+
+## Homepage templates
+
+`templates/` holds three complete homepages. Each one is a single HTML file that loads pinned SenangStart CSS, Actions and Icons from jsDelivr. They need no build step: open a file in a browser or copy it to any static host.
+
+| File | Page | Language |
+| --- | --- | --- |
+| `templates/department-of-open-source.html` | Department of Open Source, a fictional department under Kementerian Digital | English |
+| `templates/kementerian-pendidikan.html` | Rebuild of the Portal Rasmi Kementerian Pendidikan homepage (moe.gov.my) | Bahasa Melayu |
+| `templates/kementerian-sains-teknologi-inovasi.html` | Rebuild of the Kementerian Sains, Teknologi Dan Inovasi homepage (mosti.gov.my) | Bahasa Melayu |
+
+They use the same theme tokens and authoring rules as the component recipes (no `class`, `style` or custom script) and combine these components: Skiplink, Masthead, Phase banner, Navbar (dropdowns, language select, mobile menu), Search bar in a Dialog, Carousel, Tabs, Tag, Pill, Button, Link, Callout, Table, Accordion, Input with validation, Toast, Cookies banner, Toggle and Footer. The two ministry pages also have an accessibility tools panel for text size, greyscale and high contrast, like the live sites. The Department of Open Source page sticks to MYDS components only, and adds Summary list, Inset text and Footer logo.
+
+The ministry templates rebuild the structure and navigation of the public sites. Every page shows a **Templat** / **Template** phase banner saying it is not an official site. Their announcements, news, dates and readings are illustrative. The Jata Negara image is reused from the MYDS footer replica. Review the usage restrictions under [License](#license) before you deploy one publicly. Links point to `#` and show a toast instead of navigating.
+
+The docs show the templates under **Templates** in the sidebar. `/templates.html` is a gallery with live thumbnails, and each template has its own page (`/template-<id>.html`, mirrored under `/ms/`). The page loads the file into [senangwebs-one](https://www.npmjs.com/package/senangwebs-one), a CodeMirror editor with a live preview above the code. The preview has desktop, tablet and mobile widths and an optional console. Edits stay in the browser tab only: **Copy code** copies the edited version, **Reset code** restores the original, and **Download HTML** saves the original file. The editor bundle loads only on template pages. To add a template, put the file in `templates/` and add an entry to `templates.json`. `prepare.mjs` copies it to `docs/public/templates/`, rejects `class`, `style`, `on*` attributes and inline scripts, and checks that every listed component exists in the catalog.
 
 ## Tests
 

@@ -4,9 +4,13 @@ import {useData,withBase} from 'vitepress'
 import entries from './data.json'
 import upstream from '../../../upstream.json'
 const matrix={id:'coverage',title:'Coverage matrix',group:'Patterns',desc:'Find variants, states and source aliases'}
-const data=[entries[0],matrix,...entries.slice(1)]
+import templates from '../../../templates.json'
+const gallery={id:'templates',group:'Templates',title:'Template gallery',desc:'Complete homepages built from these components',ms:{title:'Galeri templat',desc:'Laman utama lengkap yang dibina daripada komponen ini'}}
+const pages=templates.map(x=>({id:'template-'+x.id,group:'Templates',title:x.title,short:x.short,desc:x.desc,ms:x.ms,template:x}))
+const data=[entries[0],matrix,gallery,...pages,...entries.slice(1)]
 import {copyPage} from '../../../theme.mjs'
 import Home from './Home.vue'
+import Templates from './Templates.vue'
 import {useI18n} from './i18n.js'
 import {highlightSource,sourceLines} from '../../../code-view.mjs'
 const {frontmatter,isDark}=useData()
@@ -66,19 +70,19 @@ function resize(){observer?.disconnect();navObserver?.disconnect();if(navExample
 <div layout="flex items:center" space="g:medium"><div layout="hidden tab:flex items:center" space="g:medium-3x" visual="text:body font:medium"><a target="_blank" rel="noopener noreferrer" href="https://bookklik-technologies.github.io/senangstart-css/" layout="inline-flex items:center" visual="hover:text:brand">SenangStart CSS<svg space="m-l:tiny" aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a><a target="_blank" rel="noopener noreferrer" href="https://github.com/govtechmy/myds" layout="inline-flex items:center" visual="hover:text:brand">{{t('MYDS source')}}<svg space="m-l:tiny" aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a><a target="_blank" rel="noopener noreferrer" href="https://github.com/bookklik-technologies/senangstart-myds" layout="inline-flex items:center" visual="hover:text:brand">GitHub<svg space="m-l:tiny" aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
 <button type="button" @click="isDark=!isDark" :aria-label="t('Dark mode')" :aria-pressed="mounted?isDark:undefined" :title="t('Toggle dark mode')" layout="flex items:center justify:center" space="w:[36px] h:[36px]" visual="text:body rounded:control cursor:pointer hover:bg:wash hover:text:ink focus-visible:[outline:2px_solid_var(--c-brand)]"><svg aria-hidden="true" layout="dark:hidden" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg aria-hidden="true" layout="hidden dark:block" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button>
 <a :href="altHref" :hreflang="ms?'en':'ms'" :lang="ms?'en':'ms'" :aria-label="ms?'Read in English':'Baca dalam Bahasa Melayu'" :title="ms?'Read in English':'Baca dalam Bahasa Melayu'" layout="flex items:center justify:center" space="h:[36px] p-x:small" visual="text:body font:strong rounded:control hover:bg:wash hover:text:ink focus-visible:[outline:2px_solid_var(--c-brand)]">{{ms?'EN':'BM'}}</a>
-<a v-if="isHome" :href="href('/overview.html')" layout="tab:hidden" visual="text:brand font:strong">{{t('Browse')}}</a><button v-else layout="tab:hidden" :aria-expanded="menu" @click="menu=!menu" visual="text:brand font:strong cursor:pointer">{{menu?t('Close'):t('Browse')}}</button></div>
+<a v-if="isHome" :href="href('/overview.html')" layout="tab:hidden" visual="text:brand font:strong">{{t('Browse')}}</a><button v-else :layout="item.template?'block':'tab:hidden'" :aria-expanded="menu" @click="menu=!menu" visual="text:brand font:strong cursor:pointer">{{menu?t('Close'):t('Browse')}}</button></div>
 </div></header>
 <template v-if="isHome"><Home/><footer space="max-w:[1200px] m-x:auto p-x:medium tab:p-x:large p-y:medium-3x" visual="border-t-w:thin border:edge text:muted text-size:mini">{{t('Independent light-theme recreation. Not an official government site or a replacement for MYDS React. Built with VitePress and SenangStart. MIT licence.')}}</footer></template>
 <div v-else layout="flex items:start" space="max-w:[1200px] m-x:auto p-x:medium tab:p-x:large tab:g:[48px]">
-<aside :layout="menu?'block tab:block tab:sticky tab:top:0 tab:overflow-y:auto':'hidden tab:block tab:sticky tab:top:0 tab:overflow-y:auto'" space="w:full tab:w:[224px] tab:max-h:[100vh] p-y:medium-3x">
+<aside :layout="menu?'block tab:block tab:sticky tab:top:0 tab:overflow-y:auto':item.template?'hidden':'hidden tab:block tab:sticky tab:top:0 tab:overflow-y:auto'" space="w:full tab:w:[224px] tab:max-h:[100vh] p-y:medium-3x">
 <nav :aria-label="t('Examples')" layout="flex col" space="g:medium-2x">
 <input type="search" v-model="query" :placeholder="t('Find an example…')" :aria-label="t('Find an example')" space="p-x:[12px] p-y:small w:full" visual="rounded:medium border-w:thin border:edge shadow:small focus:border:brand">
 <p v-if="!results.length">{{t('No matches. Try “button”.')}}</p>
 <template v-for="group in groups" :key="group"><section v-if="results.some(x=>x.group===group)">
 <h2 space="p-x:[10px] m-b:tiny" visual="text-size:mini font:strong text:muted uppercase tracking:wide">{{tr({group},'group')}}</h2>
-<a v-for="x in results.filter(x=>x.group===group)" :key="x.id" :href="link(x)" @click="menu=false" :aria-current="x.id===item.id?'page':undefined" layout="block" space="p-x:[10px] p-y:[6px]" :visual="x.id===item.id?'bg:sky text:brand font:strong rounded:control':'text:body hover:bg:paper rounded:control'">{{x.id==='index'?t('Overview'):tr(x,'title')}}</a>
+<a v-for="x in results.filter(x=>x.group===group)" :key="x.id" :href="link(x)" @click="menu=false" :aria-current="x.id===item.id?'page':undefined" layout="block" space="p-x:[10px] p-y:[6px]" :visual="x.id===item.id?'bg:sky text:brand font:strong rounded:control':'text:body hover:bg:paper rounded:control'">{{x.id==='index'?t('Overview'):tr(x,x.short?'short':'title')}}</a>
 </section></template></nav></aside>
-<main :layout="menu?'hidden tab:block flex:1':'block flex:1'" space="min-w:none p-y:medium-3x tab:p-y:large max-w:[800px]">
+<main :layout="menu?'hidden tab:block flex:1':'block flex:1'" :space="item.template?'min-w:none p-y:medium-3x tab:p-y:large':'min-w:none p-y:medium-3x tab:p-y:large max-w:[800px]'">
 <template v-if="item.id==='coverage'">
 <p visual="text:brand font:strong text-size:mini uppercase tracking:wide">Design + Develop · {{upstream.commit.slice(0,7)}}</p>
 <h1 space="m-y:small" visual="font:[Poppins,sans-serif] font:strong text-size:grand tracking:tight">{{t('Coverage matrix')}}</h1>
@@ -99,11 +103,14 @@ function resize(){observer?.disconnect();navObserver?.disconnect();if(navExample
 <div><a :href="link(x)" visual="font:strong text:deep hover:underline">{{tr(x,'title')}} →</a><p visual="text:muted text-size:mini">{{t(subset(x))}} · {{tr(x,'kind')}}</p><p visual="text-size:mini font:medium">{{x.develop.length?t('Primary preview'):t('Design illustration')}} · {{tr(x,'revisionAction')}}</p></div>
 <p><strong layout="tab:hidden">{{t('Variants: ')}}</strong>{{tr(x,'variants')}}</p><p><strong layout="tab:hidden">{{t('States: ')}}</strong>{{tr(x,'states')}}</p></div>
 <details space="m-t:small"><summary visual="text-size:mini text:body cursor:pointer font:medium">{{t('Scope and source names')}}</summary><p space="m-y:small">{{tr(x,'gap')}}</p><div layout="flex wrap" space="g:small"><a v-for="r in refs(x)" :href="r.url" target="_blank" rel="noopener noreferrer" visual="text:brand hover:underline">{{r.section}} / {{r.slug}} ↗</a></div></details></article>
+</template><template v-else-if="item.group==='Templates'">
+<Templates :item="item" :link="link"/>
+<div layout="flex wrap justify:end" space="m-t:large p-y:medium g:medium" visual="border-t-w:thin border:edge text:brand font:medium"><a :href="link(next)" visual="hover:underline">{{t('Next: {title} →',{title:tr(next,'title')})}}</a></div>
 </template><template v-else>
 <p visual="text:brand font:strong text-size:mini uppercase tracking:wide">{{item.id==='index'?t('Independent guide · {n} components',{n:rows.length}):tr(item,'group')}}</p>
 <h1 space="m-t:small m-b:[12px]" visual="font:[Poppins,sans-serif] font:strong text-size:grand tab:text-size:giant tracking:tight">{{item.id==='index'?'SenangStart MYDS':tr(item,'title')}}</h1>
 <p visual="text:body text-size:base">{{item.id==='index'?t('Try the primary examples from MYDS documentation, then copy their SenangStart HTML.'):specimen?(item.kind?tr(item,'hint'):t(item.hint)):tr(item,'desc')}}</p>
-<div v-if="item.id==='index'" layout="flex wrap" space="g:small m-t:medium"><a v-for="x in data.filter(x=>['coverage','button','input','callout'].includes(x.id))" :href="link(x)" space="p-x:[12px] p-y:[6px]" visual="text:deep font:medium bg:sky rounded:round hover:underline">{{x.id==='coverage'?t(x.title):tr(x,'title')}} →</a></div>
+<div v-if="item.id==='index'" layout="flex wrap" space="g:small m-t:medium"><a v-for="x in data.filter(x=>['coverage','templates','button','input','callout'].includes(x.id))" :href="link(x)" space="p-x:[12px] p-y:[6px]" visual="text:deep font:medium bg:sky rounded:round hover:underline">{{x.id==='coverage'?t(x.title):tr(x,'title')}} →</a></div>
 <div v-if="item.match" space="m-t:medium-3x">
 <div visual="text-size:small text:body">
 <div layout="flex wrap items:center justify:between" space="g:small"><span visual="font:medium text:body">{{item.engine==='Actions'?'SenangStart Actions':t(item.engine)}} · {{!item.kind?t('Button and tag'):item.develop.length?t('Primary documentation preview'):t('Design illustration')}}</span><a v-if="item.kind" :href="item.exampleURL" target="_blank" rel="noopener noreferrer" visual="text:brand hover:underline">{{t('MYDS source ↗')}}</a></div></div></div>

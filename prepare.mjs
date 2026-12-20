@@ -178,3 +178,23 @@ const csvMs = [
 fs.writeFileSync(pub + "coverage-ms.csv", toCSV(csvMs));
 page2("coverage.md", { en: "Coverage matrix", ms: ms.entries.coverage.title }, "coverage");
 
+
+// Homepage templates: single-file pages shown in the editor on their own routes.
+const templates = JSON.parse(fs.readFileSync("templates.json"));
+fs.rmSync(pub + "templates", { recursive: true, force: true });
+fs.mkdirSync(pub + "templates", { recursive: true });
+for (const tpl of templates) {
+  const html = fs.readFileSync("templates/" + tpl.file, "utf8");
+  const inline = [...html.matchAll(/<script\b([^>]*)>/gi)].filter(
+    ([, attrs]) => !/\bsrc=/.test(attrs) && !/type="senangstart\/config"/.test(attrs),
+  );
+  if (inline.length || /<style\b|\s(class|style|on\w+)=/i.test(html))
+    throw Error("Non-native template: " + tpl.id);
+  if (!tpl.ms?.title || !tpl.ms?.desc) throw Error("Missing Malay template text: " + tpl.id);
+  for (const id of tpl.components)
+    if (!entries.some((x) => x.id === id)) throw Error(`Unknown component in ${tpl.id}: ${id}`);
+  fs.copyFileSync("templates/" + tpl.file, pub + "templates/" + tpl.file);
+  page2(`template-${tpl.id}.md`, { en: tpl.title, ms: tpl.ms.title }, "template-" + tpl.id);
+}
+page2("templates.md", { en: "Templates", ms: "Templat" }, "templates");
+console.log(`Prepared ${templates.length} homepage templates`);

@@ -6,6 +6,7 @@ import upstream from '../../../upstream.json'
 import {libs} from '../../../theme.mjs'
 import {highlightSource,sourceLines} from '../../../code-view.mjs'
 import {useI18n} from './i18n.js'
+import templates from '../../../templates.json'
 const {ms,t,tr,href}=useI18n()
 
 const rows=entries.filter(x=>x.kind)
@@ -149,6 +150,21 @@ function onInput(){open.value=true;active.value=0}
 </ul>
 </div>
 </div>
+</section>
+
+<section space="max-w:[1200px] m-x:auto p-x:medium tab:p-x:large p-t:big-2x tab:p-t:giant" aria-labelledby="templates-title">
+<div layout="flex wrap items:end justify:between" space="g:medium">
+<div><h2 id="templates-title" visual="font:[Poppins,sans-serif] font:strong text:ink tracking:tight [font-size:clamp(1.6rem,2.6vw,2.125rem)] [line-height:1.15]">{{t('See them together in a whole homepage.')}}</h2>
+<p space="m-t:small max-w:[60ch]" visual="text:body">{{t('Three single-file templates combine the components into complete homepages. Edit the code and watch a live preview, then copy or download the page.')}}</p></div>
+<a :href="href('/templates.html')" visual="text:brand font:medium hover:underline">{{t('Open the template gallery →')}}</a>
+</div>
+<ul layout="grid tab:grid-cols:3" space="g:medium m-t:large">
+<li v-for="x in templates" :key="x.id" layout="relative flex col" space="p:medium g:tiny" visual="bg:white border-w:thin border:edge rounded:[12px] hover:border:brand focus-within:border:brand [transition:border-color_.15s]">
+<span visual="text:muted text-size:mini">{{x.lang==='ms'?'Bahasa Melayu':'English'}} · {{t('{n} components',{n:x.components.length})}}</span>
+<a :href="href('/template-'+x.id+'.html')" visual="font:strong text:ink hover:text:brand after:[content:''] after:[position:absolute] after:[inset:0]">{{tr(x,'title')}}</a>
+<span visual="text:body text-size:small">{{tr(x,'desc')}}</span>
+</li>
+</ul>
 </section>
 
 <section space="max-w:[1200px] m-x:auto p-x:medium tab:p-x:large p-t:big-2x tab:p-t:giant" aria-labelledby="copy-title">
